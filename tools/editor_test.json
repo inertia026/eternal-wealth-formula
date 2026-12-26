@@ -1,0 +1,233 @@
+{
+ "exam": {
+  "months": 54,
+  "rising": 34,
+  "first": "2022-05-31",
+  "last": "2026-10-30",
+  "ed": {
+   "year": 45.1,
+   "up": 7.4,
+   "down": -3.0,
+   "beat": 26
+  },
+  "pool": {
+   "year": 45.1,
+   "up": 7.1,
+   "down": -2.9,
+   "beat": 36
+  },
+  "kse": {
+   "year": 37.2,
+   "up": 6.5,
+   "down": -3.3,
+   "beat": 0
+  }
+ },
+ "study": {
+  "months": 54,
+  "rising": 22,
+  "first": "2017-11-30",
+  "last": "2022-04-28",
+  "ed": {
+   "year": 34.9,
+   "up": 9.5,
+   "down": -1.6,
+   "beat": 36
+  },
+  "pool": {
+   "year": 19.7,
+   "up": 8.3,
+   "down": -2.6,
+   "beat": 37
+  },
+  "kse": {
+   "year": 1.5,
+   "up": 6.0,
+   "down": -3.6,
+   "beat": 0
+  }
+ },
+ "all": {
+  "months": 108,
+  "rising": 56,
+  "first": "2017-11-30",
+  "last": "2026-10-30",
+  "ed": {
+   "year": 39.9,
+   "up": 8.2,
+   "down": -2.1,
+   "beat": 62
+  },
+  "pool": {
+   "year": 31.8,
+   "up": 7.6,
+   "down": -2.8,
+   "beat": 73
+  },
+  "kse": {
+   "year": 18.0,
+   "up": 6.3,
+   "down": -3.5,
+   "beat": 0
+  }
+ },
+ "luck": 45,
+ "months": [
+  {
+   "signal": "2025-11-28",
+   "ed": 2.1,
+   "pool": 6.1,
+   "kse": 4.9,
+   "picks": [
+    "THCCL",
+    "NBP",
+    "ENGROH",
+    "TRG",
+    "NATF"
+   ]
+  },
+  {
+   "signal": "2025-12-31",
+   "ed": 5.6,
+   "pool": 5.1,
+   "kse": 4.9,
+   "picks": [
+    "NBP",
+    "PTC",
+    "NATF",
+    "MLCF",
+    "ILP"
+   ]
+  },
+  {
+   "signal": "2026-01-30",
+   "ed": -22.9,
+   "pool": -21.7,
+   "kse": -17.9,
+   "picks": [
+    "NBP",
+    "SAZEW",
+    "NCPL",
+    "NRL",
+    "BOP"
+   ]
+  },
+  {
+   "signal": "2026-02-27",
+   "ed": -3.0,
+   "pool": 4.4,
+   "kse": 2.3,
+   "picks": [
+    "HUBC",
+    "POL",
+    "BAFL",
+    "UBL",
+    "PSO"
+   ]
+  },
+  {
+   "signal": "2026-03-31",
+   "ed": 2.0,
+   "pool": 4.7,
+   "kse": 5.4,
+   "picks": [
+    "ENGROH",
+    "POL",
+    "KEL",
+    "MCB",
+    "NBP"
+   ]
+  },
+  {
+   "signal": "2026-04-30",
+   "ed": 0.4,
+   "pool": 5.1,
+   "kse": 4.1,
+   "picks": [
+    "POL",
+    "OGDC",
+    "MEBL",
+    "NRL",
+    "HUBC"
+   ]
+  },
+  {
+   "signal": "2026-05-29",
+   "ed": 6.3,
+   "pool": 4.0,
+   "kse": 7.9,
+   "picks": [
+    "POL",
+    "MEBL",
+    "ENGROH",
+    "MCB",
+    "NESTLE"
+   ]
+  },
+  {
+   "signal": "2026-06-30",
+   "ed": 4.2,
+   "pool": -0.9,
+   "kse": -3.2,
+   "picks": [
+    "ENGROH",
+    "OGDC",
+    "MEBL",
+    "MCB",
+    "CNERGY"
+   ]
+  },
+  {
+   "signal": "2026-07-31",
+   "ed": 7.8,
+   "pool": 2.6,
+   "kse": -1.0,
+   "picks": [
+    "ATRL",
+    "NRL",
+    "FFC",
+    "ENGROH",
+    "MEBL"
+   ]
+  },
+  {
+   "signal": "2026-08-31",
+   "ed": -2.0,
+   "pool": -2.6,
+   "kse": -4.4,
+   "picks": [
+    "ATRL",
+    "POL",
+    "NRL",
+    "ENGROH",
+    "KEL"
+   ]
+  },
+  {
+   "signal": "2026-09-30",
+   "ed": -14.8,
+   "pool": -7.9,
+   "kse": -1.2,
+   "picks": [
+    "POL",
+    "ATRL",
+    "NRL",
+    "MCB",
+    "PTC"
+   ]
+  },
+  {
+   "signal": "2026-10-30",
+   "ed": -0.1,
+   "pool": 2.1,
+   "kse": 6.6,
+   "picks": [
+    "POL",
+    "OGDC",
+    "NRL",
+    "FFC",
+    "MCB"
+   ]
+  }
+ ]
+}

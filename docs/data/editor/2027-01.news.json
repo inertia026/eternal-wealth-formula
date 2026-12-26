@@ -1,0 +1,445 @@
+{
+ "month": "2027-01",
+ "signal": "2026-12-24",
+ "checked": "2026-12-27",
+ "shares": {
+  "POL": {
+   "answers": {
+    "news": {
+     "score": 0,
+     "fact": "No big company news in December.",
+     "source": ""
+    },
+    "profits": {
+     "score": 2,
+     "fact": "Profit for July to September rose 45% to Rs 8.56 billion.",
+     "source": "https://www.investify.pk/company/POL/news"
+    },
+    "strength": {
+     "score": 1,
+     "fact": "No interest-bearing loans, and a 36% return on owners' money in the 2026 accounts.",
+     "source": "accounts"
+    },
+    "sector": {
+     "score": 1,
+     "fact": "Brent oil closed at 90.80 dollars on 24 December, far higher than a year ago. That helps every oil and gas producer.",
+     "source": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+    },
+    "ahead": {
+     "score": 0,
+     "fact": "Half-year results usually come between late January and late February.",
+     "source": ""
+    }
+   },
+   "why": "Two formulas picked it, Version 8 and Novel, and it has the most points of all. Profit grew 45% in the last quarter, it has no interest-bearing loans, and it has paid Rs 100 a share in dividends in the last year. High oil prices help its sales.",
+   "risk": "Oil fell 3% in one day just before Christmas. If it keeps falling, this share usually falls too."
+  },
+  "ABOT": {
+   "answers": {
+    "news": {
+     "score": 1,
+     "fact": "Launched two new bone-treatment medicines (denosumab) in Pakistan.",
+     "source": "https://www.brecorder.com/news/40450919/abbott-launches-denosumab-biosimilars-in-pakistan"
+    },
+    "profits": {
+     "score": 2,
+     "fact": "Profit per share for January to September was 25% higher than a year earlier.",
+     "source": "accounts"
+    },
+    "strength": {
+     "score": 1,
+     "fact": "Almost no loans, and a 25% return on owners' money in the 2025 accounts.",
+     "source": "accounts"
+    },
+    "sector": {
+     "score": -1,
+     "fact": "The medicine regulator has started action against companies accused of overcharging. A study counted 17 Abbott products whose prices rose more than 50%.",
+     "source": "https://tribune.com.pk/story/2641941/medicine-prices-soar-up-to-99-after-deregulation"
+    },
+    "ahead": {
+     "score": 0,
+     "fact": "Yearly results are expected after January.",
+     "source": ""
+    }
+   },
+   "why": "Number 2 on Novel's list. The market liked its last results more than those of any other share in the pool. Profit is up 25% this year and the company has almost no loans. Medicine sales do not depend much on oil or interest rates, so it is different from the other four.",
+   "risk": "The regulator is looking hard at medicine prices. A new price limit would hurt profits."
+  },
+  "EFERT": {
+   "answers": {
+    "news": {
+     "score": 0,
+     "fact": "No big company news in December.",
+     "source": ""
+    },
+    "profits": {
+     "score": 1,
+     "fact": "Profit per share for January to September was 14% higher than a year earlier.",
+     "source": "accounts"
+    },
+    "strength": {
+     "score": 0,
+     "fact": "Loans are 1.5 times owners' money, but the return on that money is high at 53% (2025 accounts).",
+     "source": "accounts"
+    },
+    "sector": {
+     "score": 1,
+     "fact": "Urea makers raised prices in November, and unsold urea in the country fell from 720,000 to 523,000 tons in a month.",
+     "source": "https://propakistani.pk/2026/12/12/urea-gets-more-expensive-for-farmers/"
+    },
+    "ahead": {
+     "score": 0,
+     "fact": "It holds about 362,000 tons of that unsold urea, more than any other maker, so December sales matter.",
+     "source": "https://propakistani.pk/2026/12/12/urea-gets-more-expensive-for-farmers/"
+    }
+   },
+   "why": "Its price is 12% above its 200-day average, the strongest trend in the pool, and the market liked its last results. Profit is up 14% this year. Engro Fertilizers raised its urea price in November while the country's unsold stock was shrinking.",
+   "risk": "It still holds most of the unsold urea. If farmers buy less, it may have to give discounts again."
+  },
+  "ENGROH": {
+   "answers": {
+    "news": {
+     "score": 2,
+     "fact": "A news site reported on 24 December that members approved buying back up to 60 million of its own shares, about 5% of the company.",
+     "source": "https://www.investify.pk/company/ENGROH/news"
+    },
+    "profits": {
+     "score": -1,
+     "fact": "Profit for January to September fell 42% to Rs 48.4 billion. Last year had a very large one-time gain.",
+     "source": "https://www.investify.pk/company/ENGROH/news"
+    },
+    "strength": {
+     "score": 0,
+     "fact": "It owns many companies that carry their own loans, so its own accounts do not show the full picture.",
+     "source": ""
+    },
+    "sector": {
+     "score": 0,
+     "fact": "It owns fertilizer, energy and phone-tower businesses, so no single sector decides its result.",
+     "source": ""
+    },
+    "ahead": {
+     "score": 1,
+     "fact": "The buyback may run from 29 December 2026 to 22 June 2027. Buying by the company can support the price.",
+     "source": "https://propakistani.pk/2026/11/24/engro-holdings-to-buy-back-60-million-shares/"
+    }
+   },
+   "why": "Number 1 on Novel's list, in a steady upward trend. The big news is fresh: members are reported to have approved buying back up to 5% of its own shares, starting on 29 December. That can add a regular buyer in January.",
+   "risk": "We found the approval on one news site only, and 60 million shares is the most it may buy, not a promise. Profit is lower than last year, and it has paid no dividend in the last year."
+  },
+  "MTL": {
+   "answers": {
+    "news": {
+     "score": -1,
+     "fact": "Millat sold 2,330 tractors in November, only 1% more than a year earlier, while the whole market grew 23%.",
+     "source": "https://nukta.com/pakistan-auto-sales-november"
+    },
+    "profits": {
+     "score": 2,
+     "fact": "Profit per share for July to September was 54% higher than a year earlier, after allowing for the share split.",
+     "source": "accounts"
+    },
+    "strength": {
+     "score": -1,
+     "fact": "Loans were 1.8 times owners' money in the 2025 accounts.",
+     "source": "accounts"
+    },
+    "sector": {
+     "score": 1,
+     "fact": "Tractor sales in the country rose 34% in July to November.",
+     "source": "https://nukta.com/pakistan-auto-sales-november"
+    },
+    "ahead": {
+     "score": 0,
+     "fact": "Sales in the coming months depend a lot on government tractor schemes.",
+     "source": ""
+    }
+   },
+   "why": "Number 1 on Version 8's list, which means strong and calm in bad market weather. Profit rose 54% in the last quarter, and farmers are buying many more tractors than last year.",
+   "risk": "Its rival is growing much faster, and it needs loans to run its business. It is the weakest of the five on points."
+  },
+  "UBL": {
+   "answers": {
+    "news": {
+     "score": -2,
+     "fact": "The US Treasury proposed on 2 December to cut UBL's UAE branches off from dollar banking, over money suspected to be linked to Iran.",
+     "source": "https://tribune.com.pk/story/2643717/ubl-launches-internal-investigation-after-us-proposes-restrictions-on-its-uae-branches"
+    },
+    "profits": {
+     "score": 1,
+     "fact": "Profit per share for January to September was 16% higher than a year earlier.",
+     "source": "accounts"
+    },
+    "strength": {
+     "score": 0,
+     "fact": "A strong bank in the 2025 accounts, but the cost of the US case is not known.",
+     "source": ""
+    },
+    "sector": {
+     "score": 0,
+     "fact": "The State Bank kept its policy rate at 12% on 14 December.",
+     "source": "https://www.dawn.com/news/2051174"
+    },
+    "ahead": {
+     "score": -2,
+     "fact": "The public has 30 days to comment after the US notice is published. A final decision can come after that.",
+     "source": "https://tribune.com.pk/story/2643717/ubl-launches-internal-investigation-after-us-proposes-restrictions-on-its-uae-branches"
+    }
+   },
+   "why": "EFC-5 likes it because it has fallen hard. The editor leaves it out because the fall has a serious reason that is not settled: the US case against its UAE branches.",
+   "risk": "If the US drops or softens its plan, the price could jump and this list would miss it."
+  },
+  "FATIMA": {
+   "answers": {
+    "news": {
+     "score": 0,
+     "fact": "It sent notices to the exchange in November and December, but we could not confirm what they say.",
+     "source": ""
+    },
+    "profits": {
+     "score": -2,
+     "fact": "Profit per share for January to September was 30% lower than a year earlier.",
+     "source": "accounts"
+    },
+    "strength": {
+     "score": 0,
+     "fact": "Loans are 45% of owners' money, with a 20% return on that money (2025 accounts).",
+     "source": "accounts"
+    },
+    "sector": {
+     "score": 1,
+     "fact": "Urea makers raised prices in November and unsold stock is falling.",
+     "source": "https://propakistani.pk/2026/12/12/urea-gets-more-expensive-for-farmers/"
+    },
+    "ahead": {
+     "score": 0,
+     "fact": "No known event in January.",
+     "source": ""
+    }
+   },
+   "why": "Left out because profit is 30% lower this year, and it stands only fourth on Novel's list.",
+   "risk": "Higher urea prices could help it more than expected."
+  },
+  "MARI": {
+   "answers": {
+    "news": {
+     "score": -1,
+     "fact": "Its search for copper and gold has slowed after the attack near Reko Diq.",
+     "source": "https://www.energyupdate.com.pk/reko-diq-attack-slows-mari-energies-mineral-exploration-at-east-siah-diq/"
+    },
+    "profits": {
+     "score": 2,
+     "fact": "Profit per share for July to September was 37% higher than a year earlier.",
+     "source": "accounts"
+    },
+    "strength": {
+     "score": 1,
+     "fact": "Almost no loans, and a 27% return on owners' money in the 2026 accounts.",
+     "source": "accounts"
+    },
+    "sector": {
+     "score": 1,
+     "fact": "Brent oil closed at 90.80 dollars on 24 December, far higher than a year ago. That helps every oil and gas producer.",
+     "source": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+    },
+    "ahead": {
+     "score": 0,
+     "fact": "No known event in January.",
+     "source": ""
+    }
+   },
+   "why": "A good company, but only fourth on Version 8's list, and the market did not like its last results. It fell 7% in the last month.",
+   "risk": "Leaving it out would be a mistake if oil and gas shares lead the market in January."
+  },
+  "MCB": {
+   "answers": {
+    "news": {
+     "score": 0,
+     "fact": "No big company news in December.",
+     "source": ""
+    },
+    "profits": {
+     "score": 0,
+     "fact": "Profit for January to September was about the same as last year.",
+     "source": "accounts"
+    },
+    "strength": {
+     "score": 1,
+     "fact": "Deposits grew 22% to Rs 2.71 trillion.",
+     "source": "https://tradechronicle.com/mcb-posts-robust-9m-2026-earnings-declares-rs27-share-dividend/"
+    },
+    "sector": {
+     "score": 0,
+     "fact": "The State Bank kept its policy rate at 12% on 14 December.",
+     "source": "https://www.dawn.com/news/2051174"
+    },
+    "ahead": {
+     "score": 0,
+     "fact": "Yearly results usually come in February.",
+     "source": ""
+    }
+   },
+   "why": "A safe bank with a good dividend, but profit is not growing, and it is only fifth on Version 8's list.",
+   "risk": "Banks could recover quickly if the worry about UBL ends."
+  },
+  "KEL": {
+   "answers": {
+    "news": {
+     "score": -2,
+     "fact": "Its yearly meetings for 2024, 2025 and 2026 were all still open in July, with a last date of 31 December 2026.",
+     "source": "https://bloompakistan.com/k-electric-agm-extension-december-2026/"
+    },
+    "profits": {
+     "score": -2,
+     "fact": "The stock exchange told it in December 2025 to publish its missing accounts. We found no results notice since 2023, so profit cannot be checked.",
+     "source": "https://profit.pakistantoday.com.pk/2025/12/03/psx-directs-k-electric-to-submit-pending-financials-hold-agms-by-march-2026"
+    },
+    "strength": {
+     "score": -2,
+     "fact": "Reports in September said banks were pulling back credit and that it faces a severe money crisis.",
+     "source": "https://www.nation.com.pk/23-Sep-2026/k-electric-facing-severe-financial-crisis"
+    },
+    "sector": {
+     "score": -1,
+     "fact": "The regulator cut its electricity price sharply.",
+     "source": "https://www.nation.com.pk/23-Sep-2026/k-electric-facing-severe-financial-crisis"
+    },
+    "ahead": {
+     "score": -1,
+     "fact": "The last date for its late meetings is 31 December, so news can come at any time.",
+     "source": "https://bloompakistan.com/k-electric-agm-extension-december-2026/"
+    }
+   },
+   "why": "Removed. The editor does not pick a company that has not published its accounts.",
+   "risk": "If the late accounts come out and look good, the price could jump.",
+   "red_flag": {
+    "kind": "no accounts published for 270 days",
+    "source": "https://profit.pakistantoday.com.pk/2025/12/03/psx-directs-k-electric-to-submit-pending-financials-hold-agms-by-march-2026"
+   }
+  },
+  "OGDC": {
+   "answers": {
+    "news": {
+     "score": -1,
+     "fact": "It owns 8.33% of the Reko Diq mine. Work there has stopped since the attack of 4 December.",
+     "source": "https://pakera.pk/barrick-force-majeure-reko-diq/"
+    },
+    "profits": {
+     "score": 2,
+     "fact": "Profit for July to September rose 53% to Rs 58.5 billion.",
+     "source": "https://dailythedestination.com/ogdc-profit-jumps-53-to-rs58-5-billion-announces-record-dividend/"
+    },
+    "strength": {
+     "score": 1,
+     "fact": "Almost no loans in the 2026 accounts.",
+     "source": "accounts"
+    },
+    "sector": {
+     "score": 1,
+     "fact": "Brent oil closed at 90.80 dollars on 24 December, far higher than a year ago. That helps every oil and gas producer.",
+     "source": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+    },
+    "ahead": {
+     "score": 0,
+     "fact": "No date is known for work at the mine to start again.",
+     "source": ""
+    }
+   },
+   "why": "Profit is very strong, but it is last on EFC-5's list, its trend is weak, and its big mine project has stopped.",
+   "risk": "Good news about the mine or higher oil could lift it quickly."
+  },
+  "PPL": {
+   "answers": {
+    "news": {
+     "score": -2,
+     "fact": "It also owns 8.33% of the stopped Reko Diq mine, a bigger part of this company than of OGDC. It fell 3.5% on 21 December.",
+     "source": "https://pakera.pk/barrick-force-majeure-reko-diq/"
+    },
+    "profits": {
+     "score": 2,
+     "fact": "Profit per share for July to September was 26% higher than a year earlier.",
+     "source": "accounts"
+    },
+    "strength": {
+     "score": 1,
+     "fact": "Almost no loans in the 2025 accounts.",
+     "source": "accounts"
+    },
+    "sector": {
+     "score": 1,
+     "fact": "Brent oil closed at 90.80 dollars on 24 December, far higher than a year ago. That helps every oil and gas producer.",
+     "source": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+    },
+    "ahead": {
+     "score": 0,
+     "fact": "No date is known for work at the mine to start again.",
+     "source": ""
+    }
+   },
+   "why": "Profit is rising, but its price is 10% below its 200-day average and its mine project has stopped.",
+   "risk": "It has fallen a lot, so good news could lift it quickly."
+  },
+  "PTC": {
+   "answers": {
+    "news": {
+     "score": 0,
+     "fact": "The board approved taking a Telenor company into PTCL on 12 December.",
+     "source": "https://dailycapital.pk/news/ptcl-board-telenor-ldi-amalgamation-psx-december-14/"
+    },
+    "profits": {
+     "score": 1,
+     "fact": "A small profit for January to September, after a loss in the same months last year.",
+     "source": "accounts"
+    },
+    "strength": {
+     "score": -1,
+     "fact": "Loans were twice owners' money in the 2025 accounts.",
+     "source": "accounts"
+    },
+    "sector": {
+     "score": 0,
+     "fact": "No clear change for phone companies.",
+     "source": ""
+    },
+    "ahead": {
+     "score": 0,
+     "fact": "Yearly results usually come in February.",
+     "source": ""
+    }
+   },
+   "why": "The market disliked its last results more than those of any other share in the pool, its trend is the weakest, and it has heavy loans.",
+   "risk": "Joining with Telenor could improve profit faster than expected."
+  },
+  "ANL": {
+   "answers": {
+    "news": {
+     "score": 0,
+     "fact": "No big company news in December.",
+     "source": ""
+    },
+    "profits": {
+     "score": -1,
+     "fact": "Profit per share for July to September was 13% lower than a year earlier.",
+     "source": "accounts"
+    },
+    "strength": {
+     "score": -1,
+     "fact": "It is still paying old debts under a court plan, with a large payment due in 2031.",
+     "source": "https://finhisaab.com/stocks/psx-announcements/psx-ann-af783451f8e76b0c47ddf0fc/anl-azgard-nine-limited-corporate-briefing-session-presentation-fy2026"
+    },
+    "sector": {
+     "score": 1,
+     "fact": "Textile exports rose 7% in July to November.",
+     "source": "https://pkrevenue.com/pakistan-textile-exports-rise-7-percent-five-months-fy27/"
+    },
+    "ahead": {
+     "score": 0,
+     "fact": "No known event in January.",
+     "source": ""
+    }
+   },
+   "why": "The fewest points in the pool. Profit is falling and it still carries old debts.",
+   "risk": "Small shares like this can jump suddenly."
+  }
+ }
+}

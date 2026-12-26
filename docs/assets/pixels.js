@@ -78,12 +78,40 @@ function hero(cv) {
   }
   size(); addEventListener('resize', () => { size(); if (still) draw(0); }); requestAnimationFrame(draw);
 }
+/* the editor's checkpost: three trucks wait, five crates carry the names of the chosen shares */
+function desk(cv) {
+  const g = cv.getContext('2d'), names = cv.dataset.desk.split(' '), H = 118; let W;
+  const size = () => { const s = innerWidth < 700 ? 2 : 3; W = Math.ceil(cv.parentElement.clientWidth / s); cv.width = W; cv.height = H; cv.style.height = H * s + 'px'; };
+  function man(x, y, t) {
+    const n = Math.floor(t * 2) % 8 === 0 ? 1 : 0;
+    box(g, C.ink, x - 1, y - 1, 12, 13); box(g, '#c98b5a', x, y + 2, 10, 9); box(g, '#5a4636', x, y, 10, 3); box(g, '#5a4636', x + 1, y - 2, 8, 3); box(g, C.ink, x + 2, y + 5, 3, n ? 1 : 3); box(g, C.ink, x + 7, y + 5, 3, n ? 1 : 3); box(g, '#aee9f2', x + 3, y + 6, 1, n ? 0 : 1); box(g, '#aee9f2', x + 8, y + 6, 1, n ? 0 : 1); box(g, C.ink, x + 4, y + 9, 5, 1);
+    box(g, C.ink, x - 3, y + 11, 16, 25); box(g, C.cream, x - 2, y + 12, 14, 23); box(g, C.teal, x - 2, y + 12, 4, 17); box(g, C.teal, x + 8, y + 12, 4, 17); box(g, C.gold, x + 4, y + 15, 1, 1); box(g, C.gold, x + 4, y + 19, 1, 1);
+    box(g, C.ink, x - 1, y + 35, 5, 8); box(g, C.ink, x + 6, y + 35, 5, 8);
+    const l = Math.round(Math.sin(t * 2) * 2); box(g, C.cream, x + 12, y + 16 + l, 8, 4); box(g, '#c98b5a', x + 20, y + 16 + l, 3, 4); box(g, C.ink, x + 22, y + 12 + l, 2, 5); box(g, C.ink, x + 21, y + 2 + l, 11, 11); box(g, '#d6f6fb', x + 23, y + 4 + l, 7, 7); box(g, C.white, x + 24, y + 5 + l, 2, 2);
+  }
+  function crate(a, x, y, i) { const c = [C.gold, C.leaf, C.pink, C.teal, C.red][i]; box(g, C.ink, x, y, 38, 15); box(g, C.wood, x + 1, y + 1, 36, 13); box(g, C.wood2, x + 1, y + 11, 36, 1); box(g, c, x + 1, y + 1, 3, 13); box(g, c, x + 34, y + 1, 3, 13); box(g, C.cream, x + 5, y + 3, 28, 7); text(g, a.slice(0, 6), x + 19 - Math.min(a.length, 6) * 2 + 1, y + 4, C.ink); }
+  function draw(ms) {
+    const t = still ? 1 : ms / 1000, road = H - 34, wide = W > 300, post = wide ? Math.round(W * .52) : W - 136;
+    ['#ffcf6b', '#ffb98a', '#f79a9a', '#c98bb8', '#8e84c4'].reverse().forEach((c, i) => { box(g, c, 0, i * 17, W, 17); });
+    box(g, '#fff0b8', W - 70, 40, 22, 26); box(g, '#fff0b8', W - 72, 43, 26, 20);
+    for (let x = 0; x < W; x++) { const h = 24 + Math.round(9 * Math.sin(x / 21) + 5 * Math.sin(x / 8.3)); box(g, '#7a5d9c', x, road - h, 1, h); const k = 9 + Math.round(4 * Math.sin(x / 13 + 2)); box(g, '#3f7d57', x, road - k, 1, k); }
+    box(g, '#3a3350', 0, road, W, 34); box(g, C.gold, 0, road, W, 1); for (let x = 6; x < W; x += 24) box(g, C.cream, x, road + 21, 12, 2);
+    ['novel', 'efc', 'v8'].forEach((k, i) => truck(g, k, post - 100 * (i + 1) + 2, road - 32, t));
+    // checkpost with a striped barrier
+    box(g, C.ink, post, road - 58, 5, 72); box(g, C.ink, post + 78, road - 58, 5, 72); box(g, C.ink, post - 6, road - 70, 95, 15); box(g, C.red, post - 5, road - 69, 93, 13); text(g, 'EDITOR CHECKPOST', post + 10, road - 65, C.cream);
+    for (let i = 0; i < 9; i++) box(g, i % 2 ? C.cream : C.red, post + 5 + i * 3, road - 6 - i * 4, 4, 4);
+    man(post + 42, road - 28, t);
+    const cx = post + 92, up = Math.floor(t / 1.1) % 14; names.forEach((a, i) => { const n = names.length - 1 - i, lift = !still && up === n ? 2 : 0; crate(a, cx + (n % 2 ? 3 : 0), road - 4 - n * 15 - lift + (wide ? 0 : 2), i); });
+    if (!still) setTimeout(() => requestAnimationFrame(draw), 70);
+  }
+  size(); addEventListener('resize', () => { size(); if (still) draw(0); }); requestAnimationFrame(draw);
+}
 function small(cv) {
   const g = cv.getContext('2d'); cv.width = 94; cv.height = 54; const k = cv.dataset.truck;
   const draw = ms => { g.clearRect(0, 0, 94, 54); const t = still ? 1 : ms / 1000; k === 'kse' ? bus(g, 1, 2, t) : truck(g, k, 1, 2, t); if (!still) setTimeout(() => requestAnimationFrame(draw), 90); };
   requestAnimationFrame(draw);
 }
-document.querySelectorAll('canvas[data-weather]').forEach(hero); document.querySelectorAll('canvas[data-truck]').forEach(small);
+document.querySelectorAll('canvas[data-weather]').forEach(hero); document.querySelectorAll('canvas[data-desk]').forEach(desk); document.querySelectorAll('canvas[data-truck]').forEach(small);
 
 /* countdown */
 document.querySelectorAll('[data-until]').forEach(e => { const d = Math.ceil((new Date(e.dataset.until) - Date.now()) / 864e5); if (d > 0) e.textContent = d === 1 ? '1 day to go' : d + ' days to go'; });

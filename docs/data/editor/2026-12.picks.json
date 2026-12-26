@@ -1,0 +1,40 @@
+{
+ "month": "2026-12",
+ "news": {},
+ "news_checked": null,
+ "picks": [
+  "POL",
+  "FATIMA",
+  "MCB",
+  "KOHC",
+  "FFC"
+ ],
+ "removed": {},
+ "reserve": [
+  "GATM",
+  "MEBL",
+  "OGDC",
+  "KEL",
+  "PTC",
+  "PPL",
+  "SYS",
+  "ANL"
+ ],
+ "signal": "2026-11-30",
+ "status": "LOOKBACK",
+ "total": {
+  "ANL": 5.9,
+  "FATIMA": 23.9,
+  "FFC": 18.3,
+  "GATM": 18.2,
+  "KEL": 10.8,
+  "KOHC": 20.0,
+  "MCB": 21.4,
+  "MEBL": 15.4,
+  "OGDC": 14.5,
+  "POL": 39.6,
+  "PPL": 6.1,
+  "PTC": 10.0,
+  "SYS": 6.0
+ }
+}

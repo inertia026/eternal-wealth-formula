@@ -1,0 +1,485 @@
+{
+ "month": "2026-12",
+ "shares": [
+  {
+   "facts": {
+    "accounts": {
+     "debt": 0.0,
+     "roe": 35.6,
+     "sales": 10.4,
+     "year": "2026"
+    },
+    "dividend": 15.1,
+    "latest": {
+     "announced": "2026-10-20",
+     "better": true,
+     "change": 45,
+     "end": "2026-09-30",
+     "loss": false,
+     "loss_before": false,
+     "months": 3
+    },
+    "loss": false,
+    "month": 0.8,
+    "pe": 5.2,
+    "results": -0.2,
+    "stale": false,
+    "trend": -2.3
+   },
+   "formulas": {
+    "efc": 2,
+    "novel": 2,
+    "v8": 1
+   },
+   "name": "Pakistan Oilfields Limited",
+   "points": {
+    "agree": 20.0,
+    "numbers": 39.6,
+    "place": 10.0,
+    "results": 5.5,
+    "trend": 4.2
+   },
+   "sector": "Oil and Gas Exploration Companies",
+   "symbol": "POL"
+  },
+  {
+   "facts": {
+    "accounts": {
+     "debt": 45.3,
+     "roe": 19.5,
+     "sales": -28.7,
+     "year": "2025"
+    },
+    "dividend": 1.7,
+    "latest": {
+     "announced": "2026-10-29",
+     "better": false,
+     "change": -30,
+     "end": "2026-09-30",
+     "loss": false,
+     "loss_before": false,
+     "months": 9
+    },
+    "loss": false,
+    "month": 5.9,
+    "pe": 9.2,
+    "results": 0.8,
+    "stale": false,
+    "trend": 0.1
+   },
+   "formulas": {
+    "novel": 1
+   },
+   "name": "Fatima Fertilizer Company Limited",
+   "points": {
+    "agree": 0.0,
+    "numbers": 23.9,
+    "place": 10.0,
+    "results": 7.3,
+    "trend": 6.7
+   },
+   "sector": "Fertilizer",
+   "symbol": "FATIMA"
+  },
+  {
+   "facts": {
+    "accounts": {
+     "roe": 17.2,
+     "year": "2025"
+    },
+    "dividend": 8.9,
+    "latest": {
+     "announced": "2026-10-22",
+     "better": false,
+     "change": 0,
+     "end": "2026-09-30",
+     "loss": false,
+     "loss_before": false,
+     "months": 9
+    },
+    "loss": false,
+    "month": 1.0,
+    "pe": 8.2,
+    "results": 0.8,
+    "stale": false,
+    "trend": 1.4
+   },
+   "formulas": {
+    "v8": 2
+   },
+   "name": "MCB Bank Limited",
+   "points": {
+    "agree": 0.0,
+    "numbers": 21.4,
+    "place": 7.5,
+    "results": 6.4,
+    "trend": 7.5
+   },
+   "sector": "Commercial Banks",
+   "symbol": "MCB"
+  },
+  {
+   "facts": {
+    "accounts": {
+     "debt": 10.8,
+     "roe": 18.2,
+     "sales": 2.7,
+     "year": "2026"
+    },
+    "dividend": 0.0,
+    "latest": {
+     "announced": "2026-10-28",
+     "better": true,
+     "change": 12,
+     "end": "2026-09-30",
+     "loss": false,
+     "loss_before": false,
+     "months": 3
+    },
+    "loss": false,
+    "month": 12.4,
+    "pe": 8.1,
+    "results": 5.5,
+    "stale": false,
+    "trend": 6.6
+   },
+   "formulas": {
+    "novel": 5
+   },
+   "name": "Kohat Cement Company Limited",
+   "points": {
+    "agree": 0.0,
+    "numbers": 20.0,
+    "place": 0.0,
+    "results": 10.0,
+    "trend": 10.0
+   },
+   "sector": "Cement",
+   "symbol": "KOHC"
+  },
+  {
+   "facts": {
+    "accounts": {
+     "debt": 58.9,
+     "roe": 54.3,
+     "sales": 15.8,
+     "year": "2025"
+    },
+    "dividend": 8.7,
+    "latest": {
+     "announced": "2026-10-28",
+     "better": true,
+     "change": 13,
+     "end": "2026-09-30",
+     "loss": false,
+     "loss_before": false,
+     "months": 9
+    },
+    "loss": false,
+    "month": 2.5,
+    "pe": 9.0,
+    "results": 2.5,
+    "stale": false,
+    "trend": 5.9
+   },
+   "formulas": {
+    "v8": 5
+   },
+   "name": "Fauji Fertilizer Company Limited",
+   "points": {
+    "agree": 0.0,
+    "numbers": 18.3,
+    "place": 0.0,
+    "results": 9.1,
+    "trend": 9.2
+   },
+   "sector": "Fertilizer",
+   "symbol": "FFC"
+  },
+  {
+   "facts": {
+    "accounts": {
+     "debt": 123.4,
+     "roe": 0.1,
+     "sales": -17.8,
+     "year": "2026"
+    },
+    "dividend": 0.0,
+    "loss": false,
+    "month": 11.2,
+    "pe": null,
+    "results": 1.7,
+    "stale": false,
+    "trend": -1.4
+   },
+   "formulas": {
+    "novel": 3
+   },
+   "name": "Gul Ahmed Textile Mills Limited",
+   "points": {
+    "agree": 0.0,
+    "numbers": 18.2,
+    "place": 5.0,
+    "results": 8.2,
+    "trend": 5.0
+   },
+   "sector": "Textile Composite",
+   "symbol": "GATM"
+  },
+  {
+   "facts": {
+    "accounts": {
+     "roe": 31.9,
+     "year": "2025"
+    },
+    "dividend": 5.6,
+    "latest": {
+     "announced": "2026-10-22",
+     "better": true,
+     "change": 6,
+     "end": "2026-09-30",
+     "loss": false,
+     "loss_before": false,
+     "months": 9
+    },
+    "loss": false,
+    "month": 4.1,
+    "pe": 10.4,
+    "results": -0.3,
+    "stale": false,
+    "trend": 5.5
+   },
+   "formulas": {
+    "v8": 4
+   },
+   "name": "Meezan Bank Limited",
+   "points": {
+    "agree": 0.0,
+    "numbers": 15.4,
+    "place": 2.5,
+    "results": 4.5,
+    "trend": 8.3
+   },
+   "sector": "Commercial Banks",
+   "symbol": "MEBL"
+  },
+  {
+   "facts": {
+    "accounts": {
+     "debt": 0.1,
+     "roe": 16.0,
+     "sales": 12.0,
+     "year": "2026"
+    },
+    "dividend": 6.0,
+    "loss": false,
+    "month": 0.5,
+    "pe": null,
+    "results": -1.1,
+    "stale": false,
+    "trend": -0.9
+   },
+   "formulas": {
+    "v8": 3
+   },
+   "name": "Oil & Gas Development Company Limited",
+   "points": {
+    "agree": 0.0,
+    "numbers": 14.5,
+    "place": 5.0,
+    "results": 3.6,
+    "trend": 5.8
+   },
+   "sector": "Oil and Gas Exploration Companies",
+   "symbol": "OGDC"
+  },
+  {
+   "facts": {
+    "accounts": {
+     "debt": 230.0,
+     "roe": 3.6,
+     "sales": 18.4,
+     "year": "2024"
+    },
+    "dividend": 0.0,
+    "loss": false,
+    "month": 0.0,
+    "pe": null,
+    "results": null,
+    "stale": true,
+    "trend": -17.9
+   },
+   "formulas": {
+    "efc": 3
+   },
+   "name": "K-Electric Limited",
+   "points": {
+    "agree": 0.0,
+    "numbers": 10.8,
+    "place": 5.0,
+    "results": 5.0,
+    "trend": 0.8
+   },
+   "sector": "Power Generation and Distribution",
+   "symbol": "KEL"
+  },
+  {
+   "facts": {
+    "accounts": {
+     "debt": 203.3,
+     "roe": 1.1,
+     "sales": 11.5,
+     "year": "2025"
+    },
+    "dividend": 0.0,
+    "latest": {
+     "announced": "2026-10-22",
+     "better": true,
+     "change": null,
+     "end": "2026-09-30",
+     "loss": false,
+     "loss_before": true,
+     "months": 9
+    },
+    "loss": false,
+    "month": -3.7,
+    "pe": 36.6,
+    "results": -12.0,
+    "stale": false,
+    "trend": -24.6
+   },
+   "formulas": {
+    "efc": 1
+   },
+   "name": "Pakistan Telecommunication Company Ltd",
+   "points": {
+    "agree": 0.0,
+    "numbers": 10.0,
+    "place": 10.0,
+    "results": 0.0,
+    "trend": 0.0
+   },
+   "sector": "Technology and Communication",
+   "symbol": "PTC"
+  },
+  {
+   "facts": {
+    "accounts": {
+     "debt": 0.2,
+     "roe": 13.0,
+     "sales": -16.0,
+     "year": "2025"
+    },
+    "dividend": 5.5,
+    "latest": {
+     "announced": "2026-10-29",
+     "better": true,
+     "change": 26,
+     "end": "2026-09-30",
+     "loss": false,
+     "loss_before": false,
+     "months": 3
+    },
+    "loss": false,
+    "month": 1.5,
+    "pe": 5.8,
+    "results": -1.8,
+    "stale": false,
+    "trend": -2.7
+   },
+   "formulas": {
+    "efc": 5
+   },
+   "name": "Pakistan Petroleum Limited",
+   "points": {
+    "agree": 0.0,
+    "numbers": 6.1,
+    "place": 0.0,
+    "results": 2.7,
+    "trend": 3.3
+   },
+   "sector": "Oil and Gas Exploration Companies",
+   "symbol": "PPL"
+  },
+  {
+   "facts": {
+    "accounts": {
+     "debt": 7.2,
+     "roe": 20.0,
+     "sales": 14.8,
+     "year": "2025"
+    },
+    "dividend": 1.8,
+    "latest": {
+     "announced": "2026-10-26",
+     "better": true,
+     "change": 9,
+     "end": "2026-09-30",
+     "loss": false,
+     "loss_before": false,
+     "months": 9
+    },
+    "loss": false,
+    "month": 2.7,
+    "pe": 13.9,
+    "results": -2.7,
+    "stale": false,
+    "trend": -16.1
+   },
+   "formulas": {
+    "efc": 4
+   },
+   "name": "Systems Limited",
+   "points": {
+    "agree": 0.0,
+    "numbers": 6.0,
+    "place": 2.5,
+    "results": 1.8,
+    "trend": 1.7
+   },
+   "sector": "Technology and Communication",
+   "symbol": "SYS"
+  },
+  {
+   "facts": {
+    "accounts": {
+     "debt": 54.0,
+     "roe": 4.7,
+     "sales": 10.5,
+     "year": "2025"
+    },
+    "dividend": 0.0,
+    "latest": {
+     "announced": "2026-10-27",
+     "better": false,
+     "change": -13,
+     "end": "2026-09-30",
+     "loss": false,
+     "loss_before": false,
+     "months": 3
+    },
+    "loss": false,
+    "month": 4.2,
+    "pe": null,
+    "results": -3.2,
+    "stale": false,
+    "trend": -6.1
+   },
+   "formulas": {
+    "novel": 4
+   },
+   "name": "Azgard Nine Limited",
+   "points": {
+    "agree": 0.0,
+    "numbers": 5.9,
+    "place": 2.5,
+    "results": 0.9,
+    "trend": 2.5
+   },
+   "sector": "Textile Composite",
+   "symbol": "ANL"
+  }
+ ],
+ "signal": "2026-11-30",
+ "status": "LOOKBACK"
+}
