@@ -1,0 +1,374 @@
+{
+ "data_to": "2026-12-24",
+ "months": [
+  {
+   "lists": {
+    "efc": {
+     "picks": [
+      {
+       "name": "Pakistan Telecommunication Company Ltd",
+       "sector": "Technology and Communication",
+       "symbol": "PTC",
+       "why": "-26% in two months"
+      },
+      {
+       "name": "Pakistan Oilfields Limited",
+       "sector": "Oil and Gas Exploration Companies",
+       "symbol": "POL",
+       "why": "-12% in two months"
+      },
+      {
+       "name": "K-Electric Limited",
+       "sector": "Power Generation and Distribution",
+       "symbol": "KEL",
+       "why": "-2% in two months"
+      },
+      {
+       "name": "Systems Limited",
+       "sector": "Technology and Communication",
+       "symbol": "SYS",
+       "why": "-6% in two months"
+      },
+      {
+       "name": "Pakistan Petroleum Limited",
+       "sector": "Oil and Gas Exploration Companies",
+       "symbol": "PPL",
+       "why": "-4% in two months"
+      }
+     ],
+     "reserve": [
+      "NESTLE",
+      "SCBPL",
+      "OGDC",
+      "INDU",
+      "FABL"
+     ]
+    },
+    "novel": {
+     "picks": [
+      {
+       "name": "Fatima Fertilizer Company Limited",
+       "sector": "Fertilizer",
+       "symbol": "FATIMA",
+       "why": "-5% in 3 months, +320% in the 2 years before last year"
+      },
+      {
+       "name": "Pakistan Oilfields Limited",
+       "sector": "Oil and Gas Exploration Companies",
+       "symbol": "POL",
+       "why": "-9% in 3 months, +44% in the 2 years before last year"
+      },
+      {
+       "name": "Gul Ahmed Textile Mills Limited",
+       "sector": "Textile Composite",
+       "symbol": "GATM",
+       "why": "-3% in 3 months, +23% in the 2 years before last year"
+      },
+      {
+       "name": "Azgard Nine Limited",
+       "sector": "Textile Composite",
+       "symbol": "ANL",
+       "why": "-8% in 3 months, +27% in the 2 years before last year"
+      },
+      {
+       "name": "Kohat Cement Company Limited",
+       "sector": "Cement",
+       "symbol": "KOHC",
+       "why": "+4% in 3 months, +132% in the 2 years before last year"
+      }
+     ],
+     "reserve": [
+      "NCL",
+      "MCB",
+      "ABL",
+      "KAPCO",
+      "ENGROH"
+     ]
+    },
+    "v8": {
+     "picks": [
+      {
+       "name": "Pakistan Oilfields Limited",
+       "sector": "Oil and Gas Exploration Companies",
+       "symbol": "POL",
+       "why": "Strength no. 10 of 50, calm no. 1 of 15"
+      },
+      {
+       "name": "MCB Bank Limited",
+       "sector": "Commercial Banks",
+       "symbol": "MCB",
+       "why": "Strength no. 5 of 50, calm no. 2 of 15"
+      },
+      {
+       "name": "Oil & Gas Development Company Limited",
+       "sector": "Oil and Gas Exploration Companies",
+       "symbol": "OGDC",
+       "why": "Strength no. 13 of 50, calm no. 3 of 15"
+      },
+      {
+       "name": "Meezan Bank Limited",
+       "sector": "Commercial Banks",
+       "symbol": "MEBL",
+       "why": "Strength no. 3 of 50, calm no. 4 of 15"
+      },
+      {
+       "name": "Fauji Fertilizer Company Limited",
+       "sector": "Fertilizer",
+       "symbol": "FFC",
+       "why": "Strength no. 12 of 50, calm no. 5 of 15"
+      }
+     ],
+     "reserve": [
+      "ATRL",
+      "HUBC",
+      "FCEPL",
+      "ENGROH",
+      "ILP"
+     ]
+    }
+   },
+   "month": "2026-12",
+   "notices_missing": 26,
+   "result": {
+    "avg": {
+     "efc": -4.38,
+     "novel": -3.37,
+     "v8": -2.34
+    },
+    "buy": "2026-12-01",
+    "end": "2026-12-24",
+    "final": false,
+    "kse": -5.83,
+    "net": {
+     "efc": -4.76,
+     "novel": -3.76,
+     "v8": -2.73
+    },
+    "rows": {
+     "efc": [
+      {
+       "ret": -9.52,
+       "symbol": "PTC"
+      },
+      {
+       "ret": 5.77,
+       "symbol": "POL"
+      },
+      {
+       "ret": -10.39,
+       "symbol": "KEL"
+      },
+      {
+       "ret": 1.66,
+       "symbol": "SYS"
+      },
+      {
+       "ret": -9.4,
+       "symbol": "PPL"
+      }
+     ],
+     "novel": [
+      {
+       "ret": -1.04,
+       "symbol": "FATIMA"
+      },
+      {
+       "ret": 5.77,
+       "symbol": "POL"
+      },
+      {
+       "ret": -7.12,
+       "symbol": "GATM"
+      },
+      {
+       "ret": -3.95,
+       "symbol": "ANL"
+      },
+      {
+       "ret": -10.53,
+       "symbol": "KOHC"
+      }
+     ],
+     "v8": [
+      {
+       "ret": 5.77,
+       "symbol": "POL"
+      },
+      {
+       "ret": -4.95,
+       "symbol": "MCB"
+      },
+      {
+       "ret": -9.61,
+       "symbol": "OGDC"
+      },
+      {
+       "ret": -2.48,
+       "symbol": "MEBL"
+      },
+      {
+       "ret": -0.45,
+       "symbol": "FFC"
+      }
+     ]
+    }
+   },
+   "signal": "2026-11-30",
+   "status": "LOOKBACK",
+   "weather": {
+    "alarm": false,
+    "bad": true,
+    "below_high": -1.45,
+    "rate": 13.0,
+    "rate_before": 12.5,
+    "rate_up": true
+   }
+  },
+  {
+   "lists": {
+    "efc": {
+     "picks": [
+      {
+       "name": "United Bank Limited",
+       "sector": "Commercial Banks",
+       "symbol": "UBL",
+       "why": "-28% in two months"
+      },
+      {
+       "name": "Pakistan Telecommunication Company Ltd",
+       "sector": "Technology and Communication",
+       "symbol": "PTC",
+       "why": "-11% in two months"
+      },
+      {
+       "name": "K-Electric Limited",
+       "sector": "Power Generation and Distribution",
+       "symbol": "KEL",
+       "why": "-8% in two months"
+      },
+      {
+       "name": "Pakistan Petroleum Limited",
+       "sector": "Oil and Gas Exploration Companies",
+       "symbol": "PPL",
+       "why": "-7% in two months"
+      },
+      {
+       "name": "Oil & Gas Development Company Limited",
+       "sector": "Oil and Gas Exploration Companies",
+       "symbol": "OGDC",
+       "why": "-9% in two months"
+      }
+     ],
+     "reserve": [
+      "UPFL",
+      "ILP",
+      "INDU",
+      "ATLH",
+      "HBL"
+     ]
+    },
+    "novel": {
+     "picks": [
+      {
+       "name": "Engro Holdings Limited",
+       "sector": "Holding company",
+       "symbol": "ENGROH",
+       "why": "+12% in 3 months, +77% in the 2 years before last year"
+      },
+      {
+       "name": "Abbott Laboratories (Pakistan) Limited",
+       "sector": "Pharmaceuticals",
+       "symbol": "ABOT",
+       "why": "+10% in 3 months, +122% in the 2 years before last year"
+      },
+      {
+       "name": "Pakistan Oilfields Limited",
+       "sector": "Oil and Gas Exploration Companies",
+       "symbol": "POL",
+       "why": "-6% in 3 months, +36% in the 2 years before last year"
+      },
+      {
+       "name": "Fatima Fertilizer Company Limited",
+       "sector": "Fertilizer",
+       "symbol": "FATIMA",
+       "why": "+1% in 3 months, +316% in the 2 years before last year"
+      },
+      {
+       "name": "Azgard Nine Limited",
+       "sector": "Textile Composite",
+       "symbol": "ANL",
+       "why": "-2% in 3 months, +29% in the 2 years before last year"
+      }
+     ],
+     "reserve": [
+      "BAFL",
+      "FFC",
+      "MCB",
+      "SEARL",
+      "PPL"
+     ]
+    },
+    "v8": {
+     "picks": [
+      {
+       "name": "Millat Tractors Limited",
+       "sector": "Automobile Assembler",
+       "symbol": "MTL",
+       "why": "Strength no. 11 of 50, calm no. 1 of 15"
+      },
+      {
+       "name": "Pakistan Oilfields Limited",
+       "sector": "Oil and Gas Exploration Companies",
+       "symbol": "POL",
+       "why": "Strength no. 6 of 50, calm no. 2 of 15"
+      },
+      {
+       "name": "Engro Fertilizers Limited",
+       "sector": "Fertilizer",
+       "symbol": "EFERT",
+       "why": "Strength no. 10 of 50, calm no. 3 of 15"
+      },
+      {
+       "name": "Mari Energies Limited",
+       "sector": "Oil and Gas Exploration Companies",
+       "symbol": "MARI",
+       "why": "Strength no. 14 of 50, calm no. 4 of 15"
+      },
+      {
+       "name": "MCB Bank Limited",
+       "sector": "Commercial Banks",
+       "symbol": "MCB",
+       "why": "Strength no. 5 of 50, calm no. 5 of 15"
+      }
+     ],
+     "reserve": [
+      "FFC",
+      "BAFL",
+      "MEBL",
+      "HUBC",
+      "ENGROH"
+     ]
+    }
+   },
+   "month": "2027-01",
+   "notices_missing": 26,
+   "signal": "2026-12-24",
+   "status": "PREVIEW",
+   "weather": {
+    "alarm": true,
+    "bad": true,
+    "below_high": -6.08,
+    "rate": 13.0,
+    "rate_before": 12.5,
+    "rate_up": true
+   }
+  }
+ ],
+ "note": "",
+ "rate": {
+  "checked": "2026-12-26",
+  "since": "2026-10-27",
+  "value": 13.0
+ },
+ "updated": "2026-12-26"
+}

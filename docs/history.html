@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>History and understanding: Eternal Wealth Formula</title><meta name="description" content="The full report: three formulas compared with the KSE-100, explained in easy English, with the exact rules."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Cpath fill='%231d1633' d='M0 3h16v11H0z'/%3E%3Cpath fill='%23ffb400' d='M1 4h9v7H1z'/%3E%3Cpath fill='%23ff3d81' d='M4 6h3v3H4z'/%3E%3Cpath fill='%2300a7b5' d='M11 5h4v3h-4z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+10&amp;display=swap"><link rel="stylesheet" href="assets/style.css"></head>
+<body><div class="top"><div class="wrap"><a class="brand" href="index.html">Eternal Wealth Formula</a><nav aria-label="Pages"><a href="index.html">Picks</a><a href="history.html" aria-current=page>History and understanding</a><a href="technical.html">Technical</a></nav></div></div><div class="strip"></div>
+<main class="wrap book"><nav class="toc" aria-label="Chapters"><a class="p" href="#three-formulas-final-report">Three formulas: final report</a><a class="" href="#what-each-formula-does">What each formula does</a><a class="p" href="#part-1-the-comparison">Part 1: The comparison</a><a class="" href="#september-2022-to-24-december-2026">September 2022 to 24 December 2026</a><a class="" href="#longer-history">Longer history</a><a class="" href="#2025-and-2026-first-trading-day">2025 and 2026, first trading day</a><a class="" href="#year-by-year-first-trading-day">Year by year, first trading day</a><a class="" href="#how-much-depends-on-the-list-of-companie">How much depends on the list of companies?</a><a class="" href="#can-it-be-luck">Can it be luck?</a><a class="p" href="#part-2-the-strategies-in-easy-english">Part 2: The strategies in easy English</a><a class="" href="#strategy-1-version-8-strong-shares-and-c">Strategy 1: Version 8</a><a class="" href="#strategy-2-efc-5-buy-good-companies-on-s">Strategy 2: EFC-5</a><a class="" href="#strategy-3-novel-2-0-quiet-strength-in-f">Strategy 3: Novel 2.0</a><a class="" href="#which-one-suits-which-person">Which one suits which person?</a><a class="p" href="#part-3-the-exact-rules">Part 3: The exact rules</a><a class="" href="#a-the-input-files">A. The input files</a><a class="" href="#b-number-rules">B. Number rules</a><a class="" href="#c-the-price-table-all-three-formulas">C. The price table (all three formulas)</a><a class="" href="#d-buying-and-selling">D. Buying and selling</a><a class="" href="#e-version-8">E. Version 8</a><a class="" href="#f-efc-5">F. EFC-5</a><a class="" href="#g-novel-2-0">G. Novel 2.0</a><a class="" href="#h-proof-that-it-gives-the-same-answer-ev">H. Proof that it gives the same answer every time</a><a class="" href="#i-test-answers">I. Test answers</a><a class="" href="#j-limits-to-keep-in-mind">J. Limits to keep in mind</a><a class="" href="#k-the-program-three-formulas-py">K. The program: three_formulas.py</a></nav><article class="report"><p><a class="get" href="Three-Formulas-Final-Report.pdf">Open as PDF</a></p><h1 id="three-formulas-final-report">Three formulas: final report</h1><p class="sub">25 December 2026. Eternal Wealth Formula 8 (this project), EFC-5 and Novel Formula 2.0 (two sister projects), all against the KSE-100.</p><p><b>Part 1</b> compares the three. <b>Part 2</b> explains each strategy in easy English. <b>Part 3</b> gives the exact rules and a program, so any AI agent gets the same shares.</p><div class="box"><b>There is no single winner, and none of the three is proven.</b><br/>• <b>EFC-5 was best since September 2022:</b> +48.2% a year on the first trading day. Version 8 made +40.2%, Novel +36.4% and the KSE-100 +37.9%. But part of this comes from using today's list of big companies.<br/>• <b>Version 8 was the steadiest.</b> From 2015 it beat the KSE-100 on all 20 trading dates tested. It also needs its own list to work.<br/>• <b>Novel did well before 2022,</b> but it falls hardest: -29.2% in 2026.<br/><br/><b>The narrow choice for these rules is version 8.</b> It was made in this project, so this choice is not neutral.</div><h2 id="what-each-formula-does">What each formula does</h2><div class="scroll"><table><thead><tr><th></th><th>Version 8</th><th>EFC-5</th><th>Novel</th></tr></thead><tr><td><b>Idea</b></td><td>Buy strong shares. In a bad market, buy the calmest of them</td><td>The opposite: buy big companies that have <b>dropped</b> and trade quietly</td><td>Buy shares that are strong on quiet days, were forgotten for years, and are in rising sectors</td></tr><tr><td><b>Chooses from</b></td><td>The 50 most traded shares at that time</td><td>The 35 biggest companies <b>of today</b></td><td>The 50 most traded shares of 2014</td></tr><tr><td><b>Buys</b></td><td colspan="3">5 shares, equal amounts, held for one month, then all sold</td></tr></table></div><div class="box"><b>What changed since the last report.</b> To make the rules exact, all three now use one clean price table, with the real daily highs and lows for EFC-5. About 1 in 10 of the chosen shares changed for version 8 and EFC-5, and about 3 in 100 for Novel. The conclusions are the same. But one year can move a lot: version 8's 2025 result was +57.5% in the last report and is +73.8% here. <b>Trust the long-run numbers more than any single year.</b></div><h1 id="part-1-the-comparison">Part 1: The comparison</h1><h2 id="september-2022-to-24-december-2026">September 2022 to 24 December 2026</h2><p class="sub">The years in the EFC-5 report. </p><div class="chart" data-chart="rs100"></div><div class="scroll"><table class="m"><thead><tr><th>First trading day (your rule)</th><th class="n">Version 8</th><th class="n">EFC-5</th><th class="n">Novel</th><th class="n">KSE-100</th></tr></thead><tr><td><b>Return a year</b></td><td class="n">+40.2%</td><td class="n"><b>+48.2%</b></td><td class="n">+36.4%</td><td class="n">+37.9%</td></tr><tr><td>Average rising month</td><td class="n">+6.6%</td><td class="n">+6.9%</td><td class="n"><b>+7.7%</b></td><td class="n">+6.3%</td></tr><tr><td>Average falling month</td><td class="n">-2.9%</td><td class="n"><b>-2.2%</b></td><td class="n">-5.0%</td><td class="n">-3.2%</td></tr><tr><td>Largest fall (weekly closes)</td><td class="n">-26.8%</td><td class="n"><b>-17.1%</b></td><td class="n">-34.4%</td><td class="n">-20.5%</td></tr><tr class="t"><td><b>Average of 20 trading dates</b></td><td colspan="4"></td></tr><tr><td>Return a year</td><td class="n"><b>+48.0%</b></td><td class="n">+35.7%</td><td class="n">+27.2%</td><td class="n">+37.9%</td></tr><tr><td>Average falling month</td><td class="n">-2.6%</td><td class="n"><b>-2.3%</b></td><td class="n">-5.1%</td><td class="n">-3.2%</td></tr><tr><td>Dates ahead of the KSE-100</td><td class="n">20 of 20</td><td class="n">10 of 20</td><td class="n">0 of 20</td><td></td></tr></table></div><h2 id="longer-history">Longer history</h2><div class="scroll"><table class="m"><thead><tr><th>Return a year</th><th class="n">Version 8</th><th class="n">EFC-5</th><th class="n">Novel</th><th class="n">KSE-100</th></tr></thead><tr><td><b>First trading day</b></td><td colspan="4"></td></tr><tr><td>2015 to August 2022</td><td class="n">+21.1%</td><td class="n">+6.2%</td><td class="n"><b>+22.6%</b></td><td class="n">+3.8%</td></tr><tr><td>2015 to 2026</td><td class="n"><b>+27.5%</b></td><td class="n">+19.8%</td><td class="n">+27.1%</td><td class="n">+14.8%</td></tr><tr><td>Average falling month, 2015 to 2026</td><td class="n"><b>-2.6%</b></td><td class="n">-3.2%</td><td class="n">-3.9%</td><td class="n">-3.8%</td></tr><tr class="t"><td><b>Average of 20 dates</b></td><td colspan="4"></td></tr><tr><td>2015 to 2026</td><td class="n"><b>+29.6%</b></td><td class="n">+15.2%</td><td class="n">+20.7%</td><td class="n">+14.9%</td></tr><tr><td>Dates ahead, 2015 to 2026</td><td class="n">20 of 20</td><td class="n">14 of 20</td><td class="n">20 of 20</td><td></td></tr></table></div><p class="sub">Bold: the best of the four. For EFC-5, the 20-date rows use its daily scanner rule from the first test, because its exact rule needs full calendar months. Version 8 and Novel were built with knowledge of all these years, so their results prove less. EFC-5 had not seen the years before September 2022.</p><h2 id="2025-and-2026-first-trading-day">2025 and 2026, first trading day</h2><div class="scroll"><table class="m"><thead><tr><th>Bought on</th><th class="n">Version 8</th><th class="n">EFC-5</th><th class="n">Novel</th><th class="n">KSE-100</th></tr></thead><tr class="r"><td>1 Jan 2025</td><td class="n">-9.4%</td><td class="n"><b>+0.1%</b></td><td class="n">-4.5%</td><td class="n">-3.6%</td></tr><tr class="r"><td>3 Feb 2025</td><td class="n"><b>+3.2%</b></td><td class="n"><b>+3.5%</b></td><td class="n">-5.6%</td><td class="n">-0.7%</td></tr><tr class=""><td>3 Mar 2025</td><td class="n">+5.0%</td><td class="n"><b>+8.3%</b></td><td class="n"><b>+9.0%</b></td><td class="n">+6.2%</td></tr><tr class="r"><td>3 Apr 2025</td><td class="n"><b>-3.1%</b></td><td class="n">-5.9%</td><td class="n"><b>-0.9%</b></td><td class="n">-4.1%</td></tr><tr class=""><td>2 May 2025</td><td class="n">+0.9%</td><td class="n"><b>+12.8%</b></td><td class="n">+3.6%</td><td class="n">+4.2%</td></tr><tr class=""><td>2 Jun 2025</td><td class="n"><b>+9.1%</b></td><td class="n">+5.7%</td><td class="n">+6.7%</td><td class="n">+7.8%</td></tr><tr class=""><td>1 Jul 2025</td><td class="n"><b>+15.3%</b></td><td class="n">+5.8%</td><td class="n"><b>+15.6%</b></td><td class="n">+10.0%</td></tr><tr class=""><td>1 Aug 2025</td><td class="n"><b>+7.2%</b></td><td class="n"><b>+10.8%</b></td><td class="n"><b>+13.8%</b></td><td class="n">+6.3%</td></tr><tr class=""><td>1 Sep 2025</td><td class="n">+8.9%</td><td class="n">+10.3%</td><td class="n"><b>+14.4%</b></td><td class="n">+10.4%</td></tr><tr class="r"><td>1 Oct 2025</td><td class="n"><b>+9.1%</b></td><td class="n">-2.9%</td><td class="n">-4.3%</td><td class="n">-1.7%</td></tr><tr class=""><td>3 Nov 2025</td><td class="n">+3.0%</td><td class="n">+1.5%</td><td class="n">-0.7%</td><td class="n">+3.2%</td></tr><tr class=""><td>1 Dec 2025</td><td class="n"><b>+9.6%</b></td><td class="n">+4.9%</td><td class="n">+4.6%</td><td class="n">+4.9%</td></tr><tr class=""><td>1 Jan 2026</td><td class="n"><b>+7.0%</b></td><td class="n">+2.5%</td><td class="n"><b>+5.8%</b></td><td class="n">+4.9%</td></tr><tr class="r"><td>2 Feb 2026</td><td class="n">-18.4%</td><td class="n"><b>-17.5%</b></td><td class="n">-28.7%</td><td class="n">-17.9%</td></tr><tr class=""><td>2 Mar 2026</td><td class="n">-5.8%</td><td class="n"><b>+5.0%</b></td><td class="n">-2.1%</td><td class="n">+2.3%</td></tr><tr class=""><td>1 Apr 2026</td><td class="n">+4.2%</td><td class="n"><b>+5.5%</b></td><td class="n"><b>+6.1%</b></td><td class="n">+5.4%</td></tr><tr class=""><td>4 May 2026</td><td class="n">+0.7%</td><td class="n"><b>+11.6%</b></td><td class="n">+2.0%</td><td class="n">+4.1%</td></tr><tr class=""><td>1 Jun 2026</td><td class="n">+4.6%</td><td class="n">+4.2%</td><td class="n">+2.7%</td><td class="n">+7.9%</td></tr><tr class="r"><td>1 Jul 2026</td><td class="n"><b>+4.2%</b></td><td class="n"><b>-1.9%</b></td><td class="n">-4.9%</td><td class="n">-3.2%</td></tr><tr class="r"><td>3 Aug 2026</td><td class="n"><b>+3.8%</b></td><td class="n"><b>+0.1%</b></td><td class="n"><b>+7.8%</b></td><td class="n">-1.0%</td></tr><tr class="r"><td>1 Sep 2026</td><td class="n"><b>-1.3%</b></td><td class="n">-5.6%</td><td class="n"><b>-0.4%</b></td><td class="n">-4.4%</td></tr><tr class="r"><td>1 Oct 2026</td><td class="n">-6.2%</td><td class="n">-9.0%</td><td class="n">-11.1%</td><td class="n">-1.2%</td></tr><tr class=""><td>2 Nov 2026</td><td class="n">+0.6%</td><td class="n">+5.5%</td><td class="n">-1.8%</td><td class="n">+6.6%</td></tr><tr class="r"><td>1 Dec 2026</td><td class="n"><b>-1.8%</b></td><td class="n"><b>-4.4%</b></td><td class="n"><b>-3.4%</b></td><td class="n">-5.8%</td></tr><tr class="t"><td><b>2025</b></td><td class="n"><b>+73.8%</b></td><td class="n"><b>+68.1%</b></td><td class="n"><b>+60.9%</b></td><td class="n"><b>+50.7%</b></td></tr><tr class="t"><td><b>2026</b></td><td class="n"><b>-10.7%</b></td><td class="n"><b>-7.4%</b></td><td class="n"><b>-29.2%</b></td><td class="n"><b>-5.2%</b></td></tr><tr><td><b>Rs 100 became</b></td><td class="n"><b>Rs 155</b></td><td class="n"><b>Rs 156</b></td><td class="n"><b>Rs 114</b></td><td class="n"><b>Rs 143</b></td></tr><tr><td>Months ahead of the KSE-100</td><td class="n">12 of 24</td><td class="n">12 of 24</td><td class="n">10 of 24</td><td></td></tr></table></div><p class="sub">After 0.2% fees on every purchase and sale. Shaded: the KSE-100 fell. Bold: better than the KSE-100.</p><h2 id="year-by-year-first-trading-day">Year by year, first trading day</h2><div class="scroll"><table class="m"><thead><tr><th>Calendar year</th><th class="n">Version 8</th><th class="n">EFC-5</th><th class="n">Novel</th><th class="n">KSE-100</th></tr></thead><tr><td>2015</td><td class="n"><b>+3.6%</b></td><td class="n">+2.0%</td><td class="n">-7.9%</td><td class="n">+1.0%</td></tr><tr><td>2016</td><td class="n">+52.8%</td><td class="n">+15.1%</td><td class="n"><b>+152.5%</b></td><td class="n">+45.7%</td></tr><tr><td>2017</td><td class="n"><b>+22.4%</b></td><td class="n">-33.9%</td><td class="n">-1.1%</td><td class="n">-15.3%</td></tr><tr><td>2018</td><td class="n">-6.3%</td><td class="n">-3.6%</td><td class="n"><b>+3.2%</b></td><td class="n">-8.4%</td></tr><tr><td>2019</td><td class="n">-4.8%</td><td class="n"><b>+53.2%</b></td><td class="n">-10.5%</td><td class="n">+9.9%</td></tr><tr><td>2020</td><td class="n">+44.8%</td><td class="n">+34.3%</td><td class="n"><b>+82.1%</b></td><td class="n">+7.4%</td></tr><tr><td>2021</td><td class="n"><b>+48.5%</b></td><td class="n">+1.1%</td><td class="n">+13.8%</td><td class="n">+1.9%</td></tr><tr><td>2022</td><td class="n"><b>+0.6%</b></td><td class="n">-1.5%</td><td class="n">-8.4%</td><td class="n">-9.4%</td></tr><tr><td>2023</td><td class="n">+23.8%</td><td class="n"><b>+109.4%</b></td><td class="n">+59.1%</td><td class="n">+54.5%</td></tr><tr><td>2024</td><td class="n"><b>+146.3%</b></td><td class="n">+69.9%</td><td class="n">+134.6%</td><td class="n">+84.3%</td></tr><tr><td>2025</td><td class="n"><b>+75.4%</b></td><td class="n">+65.5%</td><td class="n">+61.0%</td><td class="n">+51.2%</td></tr><tr><td>2026</td><td class="n">-11.0%</td><td class="n">-5.1%</td><td class="n">-28.8%</td><td class="n"><b>-3.9%</b></td></tr></table></div><p class="sub">Here each year runs from 1 January to 31 December, so 2025 and 2026 differ a little from the page before.</p><h2 id="how-much-depends-on-the-list-of-companie">How much depends on the list of companies?</h2><div class="scroll"><table class="m"><thead><tr><th>Return a year, first trading day</th><th class="n">EFC-5<br/>since 2022</th><th class="n">Version 8<br/>since 2022</th><th class="n">EFC-5<br/>2015 to 2026</th><th class="n">Version 8<br/>2015 to 2026</th></tr></thead><tr><td>Today's 35 biggest (EFC-5's own list)</td><td class="n">+45.5%</td><td class="n">+35.4%</td><td class="n">+18.7%</td><td class="n">+12.5%</td></tr><tr><td>The 50 most traded at the time (version 8's own list)</td><td class="n">+22.2%</td><td class="n">+38.3%</td><td class="n">+2.5%</td><td class="n">+26.1%</td></tr><tr><td>The 35 biggest at the time</td><td class="n">+31.1%</td><td class="n">+20.4%</td><td class="n">+9.8%</td><td class="n">+8.0%</td></tr><tr class="t"><td>KSE-100</td><td class="n">+37.9%</td><td class="n">+37.9%</td><td class="n">+14.8%</td><td class="n">+14.8%</td></tr></table></div><p><b>A lot.</b> A company that fell and never recovered is not on today's list, so EFC-5's past looks better than it was. With the 35 biggest companies of each time, both formulas were behind the KSE-100. Version 8's own list could be known at the time; EFC-5's could not.</p><p class="sub">From the first test, with the older price table, so the own-list numbers differ a little from the tables above. The 35 biggest of each time are an estimate.</p><h2 id="can-it-be-luck">Can it be luck?</h2><p>How many of 1,000 random picks from the same list did each formula beat, on the first trading day?</p><div class="scroll"><table class="m"><thead><tr><th></th><th class="n">Version 8</th><th class="n">EFC-5</th><th class="n">Novel</th></tr></thead><tr><td>September 2022 to 2026</td><td class="n">99.7%</td><td class="n">99.6%</td><td class="n">94%</td></tr><tr><td>2015 to August 2022</td><td class="n">over 99.8%</td><td class="n">99.7%</td><td class="n">over 99.8%</td></tr></table></div><p class="sub">95% or more is a good sign. EFC-5 scores better here than in the earlier report (96% and 91%), because its real daily highs and lows and the cleaner prices are now used. All three makers tried many ideas before choosing, so the true evidence is weaker than these numbers.</p><h1 id="part-2-the-strategies-in-easy-english">Part 2: The strategies in easy English</h1><p>All three work the same way for you. <b>On the last trading day of the month, after the market closes, you find 5 shares. On the first trading day of the new month, you sell the old 5 and buy the new 5 in equal amounts.</b> Then you do nothing for a month. No cash, no halving, no weekly checks. Only the way of choosing is different.</p><h2 id="strategy-1-version-8-strong-shares-and-c">Strategy 1: Version 8, "strong shares, and calm ones in bad weather"</h2><p><b>The thinking.</b> Shares that have been rising for a year often keep rising for a while, because good news spreads slowly and buyers arrive late. But strong shares can also fall hard when the market turns. So version 8 first asks, "How is the weather?" In good weather it takes the strongest shares. In bad weather it still takes strong shares, but only the calm ones.</p><ol><li><b>Make the list.</b> Take the 50 shares in which the most money was traded in the last 120 trading days. You can always buy and sell these.</li>
+<li><b>Give each share a strength score with three parts.</b> Each part is a place in the race among the 50.<ul><li><b>The year:</b> how much it rose in the last year, leaving out the last month. The last month is left out because very fast jumps often fall back.</li><li><b>Near the top:</b> how close the price is to its highest price of the year. Shares near their high have few disappointed owners waiting to sell.</li><li><b>Results day:</b> how much better than the other shares it did around its last results announcement. A good reaction means the results surprised people.</li></ul></li>
+<li><b>Check the weather.</b> It is bad if one of these is true: the State Bank's rate is higher than about 6 months ago, or the KSE-100 has fallen 5% or more from its high of the last month and has not recovered yet.</li>
+<li><b>Good weather:</b> buy the 5 strongest.</li>
+<li><b>Bad weather:</b> take the 15 strongest, and from those buy the 5 calmest. A calm share has small daily moves, does not swing much with other shares, and loses little on days when the KSE-100 falls.</li></ol><p><b>A real example.</b> On 31 August 2026 the State Bank rate was 12.5%. About 6 months earlier it was 11.5%. So the weather was bad. The strongest share was BOP, but it was the wildest of the 15, so it was not bought. These 5 were:</p><div class="scroll"><table class="m"><thead><tr><th>Share</th><th class="n">Place in strength</th><th class="n">Place in calm</th><th class="n">Next month</th></tr></thead><tr><td>POL</td><td class="n">12</td><td class="n">1</td><td class="n">+3.2%</td></tr><tr><td>ATRL</td><td class="n">7</td><td class="n">2</td><td class="n">-0.2%</td></tr><tr><td>MEBL</td><td class="n">14</td><td class="n">3</td><td class="n">-3.3%</td></tr><tr><td>BAFL</td><td class="n">15</td><td class="n">4</td><td class="n">-1.6%</td></tr><tr><td>FFC</td><td class="n">10</td><td class="n">5</td><td class="n">-2.5%</td></tr></table></div><p>They lost 0.9% on average before fees. The KSE-100 lost 4.4%, and BOP lost 12.5%. <b>This is one good month, chosen to show the steps.</b> In the very next month version 8's shares lost more than the KSE-100.</p><p><b>When it does well:</b> long rises, and slow falls where people hide in calm shares. <b>When it does badly:</b> when the leaders suddenly change, as in 2019 and 2023, when weak shares jumped and strong ones stood still. It can also fall as fast as the market in a sudden crash, because it never holds cash.</p><h2 id="strategy-2-efc-5-buy-good-companies-on-s">Strategy 2: EFC-5, "buy good companies on sale"</h2><p><b>The thinking.</b> Big companies rarely disappear. When one of them falls for two or three months, people often get too afraid and sell too cheaply. When the selling dries up, the price often comes back. So EFC-5 does the opposite of version 8: it buys what has <b>dropped</b>, if the selling has gone quiet.</p><ol><li><b>Use a fixed list</b> of 35 of the biggest companies on the exchange.</li>
+<li><b>Measure six things</b> at the end of the month:<ul><li><b>Two-month drop:</b> the more it fell in two months, the better.</li><li><b>Below its 3-month average:</b> the further below, the better.</li><li><b>Below its 6-month average:</b> the further below, the better.</li><li><b>Behind its own sector:</b> it did worse than similar companies in three months. This finds the one that was left behind.</li><li><b>Quiet trading:</b> fewer shares changed hands this month than usual. This says the panic is over.</li><li><b>A failed jump:</b> during the month the price went up and came back down. This counts half.</li></ul></li>
+<li><b>Make the six comparable.</b> For each one, ask how far the share is from the average of the list. Then add them up.</li>
+<li><b>Buy the 5 highest totals.</b> It does not look at the weather.</li></ol><p><b>A real example.</b> On 31 August 2026 it chose KEL, SYS, EFERT, BAHL and ENGROH. KEL and SYS had both fallen about 15% in two months. In the next month EFERT rose 4.9%, but KEL fell another 16.4%. The 5 lost 5.2% on average, and the KSE-100 lost 4.4%. That is the danger of this strategy: <b>a share that is cheap can get cheaper.</b></p><p><b>When it does well:</b> when the market jumps back after fear, as in 2019 and 2023. <b>When it does badly:</b> when bad news is real and the falling goes on, as in 2017. Its report also says to read the news and skip a company in serious trouble. That step depends on a person's opinion, so it is <b>not</b> in the exact rules and not in any result here.</p><h2 id="strategy-3-novel-2-0-quiet-strength-in-f">Strategy 3: Novel 2.0, "quiet strength in forgotten shares"</h2><p><b>The thinking.</b> On big days everything moves together, so you learn little. On quiet days, a share that still rises has patient buyers. If that share was also forgotten for years, and the crowd has not arrived yet, there may be room to rise.</p><ol><li><b>Use a fixed list:</b> the 50 most traded shares of 2014. It never changes, so the test cannot cheat by using today's winners.</li>
+<li><b>Give each share four marks:</b><ul><li><b>Silent:</b> how much it beat the KSE-100 on quiet days, when the index moved less than 1%. It looks at about half a year, one year and a year and a half.</li><li><b>Forgotten:</b> how badly it did in the years <b>before</b> the last year. The worse it was then, the higher the mark.</li><li><b>Uncrowded:</b> the price went up, but not much money rushed in. A high mark means the crowd has not come yet.</li><li><b>Tide:</b> the other companies in the same sector rose in the last three months.</li></ul></li>
+<li><b>Take the average of the four marks</b> and buy the 5 highest.</li></ol><p><b>A real example.</b> On 31 August 2026 it chose NRL, TRG, ATRL, OGDC and ENGROH. NRL rose 7.3% in the next month and OGDC fell 5.5%. Together they stayed level, while the KSE-100 lost 4.4%.</p><p><b>When it does well:</b> when old, ignored sectors wake up, as in 2016, 2020 and 2024. <b>When it does badly:</b> when those sectors turn together. It often holds several shares of one sector, so it can fall hard, as in 2026. Seven shares on its list have no partner in their sector and can never be bought.</p><h2 id="which-one-suits-which-person">Which one suits which person?</h2><div class="scroll"><table class="s"><thead><tr><th>If you want</th><th>Look at</th><th>Accept that</th></tr></thead><tr><td>The steadiest result across dates and years</td><td><b>Version 8</b></td><td>There are more steps, and you need results dates and the State Bank rate</td></tr><tr><td>The simplest idea, and big known companies</td><td><b>EFC-5</b></td><td>You buy falling shares, and its past looks better than it was</td></tr><tr><td>Big gains, and you can wait through big losses</td><td><b>Novel</b></td><td>It was behind the KSE-100 on all 20 dates since 2022</td></tr></table></div><h1 id="part-3-the-exact-rules">Part 3: The exact rules</h1><p>This part is for programmers and AI agents. <b>Same data in, same shares out.</b> The program is the final word. If the text and the program ever differ, the program is right.</p><div class="box"><b>Instructions for an AI agent</b><br/>1. Take <span class="c">three_formulas.py</span>. <a download="" href="three_formulas.py">Download it here</a>. Do not rewrite it from memory.<br/>2. Run <span class="c">python three_formulas.py check DATA_FOLDER</span>. All three lines must say PASS. If one says FAIL, stop and tell the user.<br/>3. After the last close of a month, run <span class="c">python three_formulas.py picks DATA_FOLDER YYYY-MM-DD</span> with that date.<br/>4. Report the 5 shares as printed. Do not swap a share, add cash, change amounts, read news or use your own opinion.<br/>5. If data is missing or late, say so. Never guess or fill in a price.<br/>6. Never place orders. Tell the user this is research and is not proven.<br/>7. Add new State Bank rate changes to <span class="c">RATES</span> and new results notices to the data. Change nothing else.</div><h2 id="a-the-input-files">A. The input files</h2><div class="scroll"><table class="s"><thead><tr><th>File</th><th>Columns used</th><th>Notes</th></tr></thead><tr><td class="c">prices_history.csv</td><td>symbol, date, open, high, low, close, close_traded, volume_traded</td><td>To 29 November 2024. <span class="c">close</span> is adjusted for bonus, split and rights shares, and is empty if unknown</td></tr><tr><td class="c">prices_daily.csv</td><td>symbol, date, open, high, low, close, volume, adj_factor</td><td>From 2 December 2024. Traded price = close / adj_factor. Traded volume = volume x adj_factor</td></tr><tr><td class="c">kse100_daily.csv</td><td>date, close</td><td>Its dates are the only trading days</td></tr><tr><td class="c">announcements.csv</td><td>symbol, date, title</td><td>For version 8. Our copy ends in October 2026, so new results notices must be added</td></tr><tr><td>State Bank rate</td><td>inside the program</td><td>Reverse repo (ceiling) rate. <b>Add each new change to the program</b></td></tr></table></div><h2 id="b-number-rules">B. Number rules</h2><ul><li>64-bit floating-point numbers (IEEE 754). Only + - x / and square root are used. Long sums use exact summation (<span class="c">math.fsum</span>). No random numbers.</li><li><b>Rank:</b> round values to 12 decimals. The smallest gets 1/n and the largest gets n/n. Equal values share the average of their places. A missing value gets no rank.</li><li><b>Final order:</b> highest score first, rounded to 9 decimals (Novel: 6). Equal scores go in alphabetical order.</li><li>t - 21 means 21 trading days before t. A window of n days includes day t.</li></ul><h2 id="c-the-price-table-all-three-formulas">C. The price table (all three formulas)</h2><ol><li>Start on 1 June 2008. Use only the days in the KSE-100 file, and only rows with a traded price above 0.</li><li><b>R, the daily move:</b> if this row and the share's row before it both have an adjusted close, R = close / close before - 1. If not, use the traded closes. In that case, if the size of R is more than L x min(days between the two rows, 5), then R = 0, because it is a bonus or split and not a real move. L = max(limit, 1 / traded price before) + 0.006. The limit is 0.05 before 1 March 2020, 0.075 before 1 June 2023, and 0.10 after.</li><li><b>P, the price index:</b> 100 on the first day, then multiplied by (1 + R). On a day without a row, R = 0 and P stays the same.</li><li><b>Value</b> = traded price x traded volume. Cash dividends are not used.</li><li>Open, high and low are scaled to P. If any of the three is missing, all three are equal to P.</li></ol><h2 id="d-buying-and-selling">D. Buying and selling</h2><ol><li><b>s</b> = last trading day of the month. Choose with data up to the close of s.</li><li><b>t</b> = first trading day of the next month. Sell all old shares and buy the first 5 names at the close of t, in equal rupee amounts.</li><li>If a new share cannot be bought (locked at its upper limit, or not trading), take the next name in the order.</li><li>If an old share cannot be sold (locked at its lower limit), keep it until the next monthly trading day. Split the rest of the money equally.</li><li>Tests charge 0.2% on everything sold and everything bought.</li></ol><h2 id="e-version-8">E. Version 8</h2><ol><li><b>Group:</b> shares in <span class="c">V8_LIST</span> with at least 253 priced days, and trading on at least 15 of the last 20 days. Keep the 50 with the highest average value over 120 days. ENGRO is not used from 29 November 2024; ENGROH has its own history.</li><li><b>g(i)</b> = plain average of R(i) over the group of day i - 1.</li><li><b>M</b> = P(s-21) / P(s-252) - 1. <b>H</b> = P(s) / highest P of the last 252 days - 1.</li><li><b>A:</b> notices whose title contains "financial result" and not "other th", in any letter case, from 2021. j = first trading day on or after the notice date. Take the latest j with j + 1 ≤ s ≤ j + 71. A = sum of R - g on days j-1, j and j+1.</li><li><b>Strength</b> = rank(M) + rank(H) + rank(A) inside the group. If A is missing, use 0.5 for its rank.</li><li><b>Alarm:</b> starts off on 1 June 2008. Each day: if KSE-100 ≤ 0.95 x its highest close of 21 days, on. If not, and it is on, and KSE-100 is above its 21-day average, off. If neither, no change.</li><li><b>Bad weather</b> = the State Bank rate on s is higher than on s - 126, or the alarm is on.</li><li><b>Good weather:</b> order by strength.</li><li><b>Bad weather:</b> take the first 15 by strength. Order them by calm, highest first; ties go to the stronger share. <b>Calm</b> is the average of four ranks, each made inside the whole group of 50:<ul><li>minus the standard deviation of R, 120 days (divide by n - 1)</li><li>minus the slope of R against g, 120 days</li><li>the average R on days in the last 252 when the KSE-100 fell</li><li>minus the slope of R against the KSE-100 move, on those same falling days</li></ul>Slope of y against x = sum of (y - mean y)(x - mean x) / sum of (x - mean x)².</li></ol><h2 id="f-efc-5">F. EFC-5</h2><ol><li><b>List and sectors:</b> fixed. <b>Energy Minerals:</b> OGDC MARI PPL POL PSO. <b>Finance:</b> MEBL UBL MCB HBL NBP SCBPL ABL BAFL BAHL AKBL FABL. <b>Process Industries:</b> FFC ENGROH FATIMA EFERT. <b>Non-Energy Minerals:</b> LUCK BWCL FCCL. <b>Consumer Non-Durables:</b> PAKT NESTLE COLG UPFL ILP. <b>Utilities:</b> HUBC KEL. <b>Communications:</b> PTC. <b>Consumer Durables:</b> ATLH INDU. <b>Technology Services:</b> SYS. <b>Producer Manufacturing:</b> MTL. </li><li><b>Can be chosen:</b> at least 130 priced days, trading on at least 10 of the last 20 days, and a price at each of the last 6 month ends.</li><li>C0 is P on day s. C1 to C5 are P at the last trading day of the 5 months before. V0, V1 and V2 are the shares traded in the last three calendar months (sum of value / P).</li><li><b>x1</b> = C0/C2 - 1. <b>x2</b> = C0 / average(C0..C2) - 1. <b>x3</b> = C0 / average(C0..C5) - 1. <b>x4</b> = (C0/C3 - 1) minus the average of the same number over all listed shares of its sector that can be chosen, itself included. <b>x5</b> = V0 / average(V0..V2).</li><li><b>x6</b> = (high - max(open, C0)) / (high - low), never below 0. Open is the month's first open. High and low are the highest and lowest of the month. If high = low, x6 = 0.</li><li><b>Z(x)</b> = (x - average) / standard deviation over the shares that can be chosen (divide by n - 1).</li><li><b>Score</b> = -Z(x1) - Z(x2) - Z(x3) - Z(x4) - Z(x5) + 0.5 x Z(x6). Highest first. No news step.</li></ol><h2 id="g-novel-2-0">G. Novel 2.0</h2><ol><li><b>List and sectors:</b> fixed. <b>Commercial Banks:</b> UBL NBP MCB BAFL BOP FABL HBL AKBL ABL BAHL. <b>Cement:</b> DGKC LUCK MLCF FCCL PIOC CHCC KOHC. <b>Oil and Gas Marketing Companies:</b> PSO WAFI SSGC SNGP. <b>Oil and Gas Exploration Companies:</b> PPL MARI OGDC POL. <b>Textile Composite:</b> NML NCL GATM ANL. <b>Power Generation and Distribution:</b> HUBC KEL KAPCO PKGP. <b>Fertilizer:</b> ENGRO FFC FATIMA. <b>Pharmaceuticals:</b> GLAXO SEARL ABOT. <b>Refinery:</b> ATRL NRL. <b>Technology and Communication:</b> PTC TRG. <b>Food and Personal Care Products:</b> FCEPL. <b>Cable and Electrical Goods:</b> PAEL. <b>Insurance:</b> AICL. <b>Automobile Assembler:</b> HCAR. <b>Transport:</b> PIBTL. <b>Paper, Board &amp; Packaging:</b> PKGS. <b>Glass and Ceramics:</b> TGL. </li><li><b>Can be chosen:</b> at least 1,000 priced days, and at least one other share of its sector on the list. ENGRO continues as ENGROH from 2 December 2024. All ranks are inside the shares with 1,000 days.</li><li>K = daily move of the KSE-100. X = R - K.</li><li><b>Silent:</b> average X on days when K is between -1% and +1% (not equal), over the last 125, 250 and 375 days.</li><li><b>Forgotten:</b> P(s-n) / P(s-250), for n = 500, 750 and 1,000.</li><li><b>Uncrowded:</b> rank of P(s) / P(s-n), minus rank of money flow, for n = 42, 63 and 126. Money flow = sum of (sign of X x value) / sum of value over n days, with X rounded to 12 decimals.</li><li>For Silent and Forgotten, rank each of the three windows, average the three ranks, and rank again. For Uncrowded, average the three differences and rank.</li><li><b>Tide:</b> the growth over the last 63 days of the equal average of the <b>other</b> listed shares of its sector. Each day, average their R; multiply up (1 + average). Rank once.</li><li><b>Score</b> = 100 x (Silent + Forgotten + Uncrowded + Tide) / 4, rounded to 6 decimals.</li></ol><h2 id="h-proof-that-it-gives-the-same-answer-ev">H. Proof that it gives the same answer every time</h2><div class="scroll"><table class="s"><thead><tr><th>Test</th><th>Result</th></tr></thead><tr><td>Windows with Python 3.12 and 3.14, and Linux with Python 3.14</td><td>Same codes for all 432 monthly lists (144 months x 3)</td></tr><tr><td>Internal order shuffled three times</td><td>Same codes</td></tr><tr><td>One number changed on purpose</td><td>The check said FAIL, as it should</td></tr><tr><td>Version 8's first program, on this price table</td><td>718 of 720 picks the same</td></tr><tr><td>Novel's first program, on this price table</td><td>715 of 720 picks the same</td></tr><tr><td>EFC-5 written a second time from these rules</td><td>720 of 720 the same, in the same order</td></tr><tr><td>EFC-5 against the picks in its own report</td><td>229 of 255 the same; all 55 of 2026. Its older prices differ from ours</td></tr></table></div><p><b>The one condition: the data must be the same.</b> Another website may round prices differently, or adjust bonus shares in another way. Then a share near fifth place can change. That is a difference in the data, not in the rules. PSX data may not be passed on publicly, so each user needs their own copy.</p><h3>Fingerprints (SHA-256)</h3><div class="scroll"><table class="s"><tr><td>prices_history.csv</td><td class="hx">a7f842393da76ea130bb2a9079a90fbb27cba33a8c70c7fd607bd4155deed2f4</td></tr><tr><td>prices_daily.csv</td><td class="hx">3889edc5ca384496b109330f52a93a798247a801d49d5714a1b000d46063681f</td></tr><tr><td>kse100_daily.csv</td><td class="hx">cf3e3adb4ca43ba38fae10d6527b0d6d4089dd1c73b8a638b1873c3a43910c9e</td></tr><tr><td>announcements.csv</td><td class="hx">db03affd06cb9304cbe9098d6d81c47e721872849def946eb48805ff14229335</td></tr><tr><td>three_formulas.py</td><td class="hx">06b4c262ac3e969518e9994df332ffc3d843d8da6d88d971fea33f4ce5397fe1</td></tr><tr><td>Version 8, 144 lists</td><td class="hx">c63cb7a7833d13e02671cab029623428813b4b152f527742477cb9964a64a06f</td></tr><tr><td>EFC-5, 144 lists</td><td class="hx">9401561141d13c594d55dc3638109889ae34505f0b2ea2d0512251277ce97c07</td></tr><tr><td>Novel 2.0, 144 lists</td><td class="hx">4a6065def74e716bccb3940e94e4774d822f8e21d2fdb5fc8bda602b1a379316</td></tr></table></div><p class="sub">The 144 lists run from December 2014 to November 2026. They stay the same when new days are added to the data, but not when old prices are changed. New bonus shares change old adjusted prices, so keep the old files as they are for the check.</p><h2 id="i-test-answers">I. Test answers</h2><p>Your own program must give these shares, in this order. They are past choices for checking, not advice.</p><div class="scroll"><table class="tv"><thead><tr><th>Signal day</th><th>Version 8</th><th>EFC-5</th><th>Novel 2.0</th></tr></thead><tr><td>2024-12-31</td><td>THCCL SSGC GLAXO PSO UBL</td><td>POL FABL ILP COLG ATLH</td><td>SEARL GLAXO FFC SSGC FATIMA</td></tr><tr><td>2025-01-31</td><td>UBL EFERT FATIMA FFC LUCK</td><td>KEL ILP SCBPL MEBL FABL</td><td>FFC SEARL GLAXO FATIMA PSO</td></tr><tr><td>2025-02-28</td><td>CNERGY GHNI NBP DGKC BOP</td><td>KEL HBL POL MARI PPL</td><td>FFC FATIMA FCCL ENGROH SSGC</td></tr><tr><td>2025-03-27</td><td>DGKC GLAXO THCCL GHNI LUCK</td><td>HBL KEL BAFL MTL POL</td><td>FCCL DGKC FFC NML MLCF</td></tr><tr><td>2025-04-30</td><td>UBL FFC MEBL LUCK SAZEW</td><td>EFERT ILP PPL KEL PTC</td><td>MLCF NML FCCL DGKC SSGC</td></tr><tr><td>2025-05-30</td><td>NBP GHNI UBL DGKC FFC</td><td>MTL POL INDU PAKT ABL</td><td>MLCF NML FCCL DGKC PSO</td></tr><tr><td>2025-06-30</td><td>NBP UBL FFC GHNI DGKC</td><td>INDU SCBPL MTL COLG MARI</td><td>AKBL NBP NML BOP MLCF</td></tr><tr><td>2025-07-31</td><td>UBL AKBL FFC NBP GHNI</td><td>FCCL MARI KEL PTC LUCK</td><td>ANL NBP NML BOP GATM</td></tr><tr><td>2025-08-29</td><td>UBL DGKC POWER AKBL BOP</td><td>PTC MARI COLG EFERT MTL</td><td>ANL NML NBP GATM DGKC</td></tr><tr><td>2025-09-30</td><td>BOP THCCL UBL DGKC AKBL</td><td>ABL COLG SCBPL MTL INDU</td><td>BOP DGKC ANL MLCF ATRL</td></tr><tr><td>2025-10-31</td><td>FFC UBL MEBL NATF AKBL</td><td>SCBPL POL UPFL MTL FCCL</td><td>TRG BOP DGKC AKBL MLCF</td></tr><tr><td>2025-11-28</td><td>NBP THCCL NATF PTC HBL</td><td>KEL BWCL POL ENGROH SCBPL</td><td>TRG ENGROH NRL BOP DGKC</td></tr><tr><td>2025-12-31</td><td>NBP NATF PTC HBL UBL</td><td>BAHL POL ILP COLG NESTLE</td><td>MLCF DGKC ENGROH FATIMA TRG</td></tr><tr><td>2026-01-30</td><td>NBP SAZEW NCPL MEBL NPL</td><td>MARI UPFL BWCL PSO COLG</td><td>BOP NRL DGKC TRG MLCF</td></tr><tr><td>2026-02-27</td><td>POL UBL MEBL BAFL HUBC</td><td>PSO SYS MARI PAKT BAHL</td><td>NRL TRG HUBC BOP MCB</td></tr><tr><td>2026-03-31</td><td>POL MCB MEBL BAFL HBL</td><td>NBP PSO FATIMA AKBL PAKT</td><td>ENGROH NRL KEL OGDC ABL</td></tr><tr><td>2026-04-30</td><td>POL MCB MEBL OGDC ATRL</td><td>NBP FATIMA PTC SCBPL PPL</td><td>NRL POL HUBC KEL OGDC</td></tr><tr><td>2026-05-29</td><td>POL MCB MEBL OGDC ATRL</td><td>PSO NBP NESTLE BWCL POL</td><td>POL TRG NRL ENGROH PTC</td></tr><tr><td>2026-06-30</td><td>MCB OGDC MEBL CNERGY HUBC</td><td>BAFL PSO NESTLE ABL UPFL</td><td>ENGROH PTC TRG POL GATM</td></tr><tr><td>2026-07-31</td><td>ATRL OGDC FFC MEBL BAFL</td><td>KEL EFERT SYS PSO PPL</td><td>TRG NRL ENGROH POL ATRL</td></tr><tr><td>2026-08-31</td><td>POL ATRL MEBL BAFL FFC</td><td>KEL SYS EFERT BAHL ENGROH</td><td>NRL TRG ATRL OGDC ENGROH</td></tr><tr><td>2026-09-30</td><td>POL MCB ATRL MEBL FFC</td><td>KEL NBP PTC SYS BAHL</td><td>NRL POL OGDC ATRL PPL</td></tr><tr><td>2026-10-30</td><td>POL MCB FFC MEBL OGDC</td><td>PTC NBP KEL FATIMA SYS</td><td>NRL POL ATRL OGDC PPL</td></tr><tr><td>2026-11-30</td><td>POL EFERT MCB OGDC MEBL</td><td>PTC POL KEL SYS PPL</td><td>FATIMA POL GATM ANL KOHC</td></tr></table></div><h2 id="j-limits-to-keep-in-mind">J. Limits to keep in mind</h2><ul><li>Lists are fixed on purpose. New companies are not added, and Version 8 can only choose from the 129 names in the program.</li><li>Most companies in the old data are ones that survived, so every past result looks a little too good.</li><li>Results leave out cash dividends. The KSE-100 includes them.</li><li>Do not change a number in the rules after a bad month. If you do, it is a new formula and needs a new test.</li><li>This is research, not personal investment advice.</li></ul><h2 id="k-the-program-three-formulas-py">K. The program: three_formulas.py</h2><p class="sub"><a download="" href="three_formulas.py">Download the file</a> instead of copying it from the page, because copying can lose spaces.</p><pre>"""THREE FORMULAS 1.0 - Version 8, EFC-5 and Novel 2.0 for the Pakistan Stock Exchange.
+Plain Python 3.8 or newer. No add-ons, no internet, no random numbers.
+  python three_formulas.py picks DATA_FOLDER 2026-11-30   five shares of each formula
+  python three_formulas.py check DATA_FOLDER              proves this copy works correctly
+Research only, not investment advice."""
+import csv, hashlib, os, sys
+from bisect import bisect_left, bisect_right
+from math import fsum, sqrt
+
+START = '2008-06-01'
+V8_LIST = '''ABL ABOT AGL AGP AHCL AICL AIRLINK AKBL ANL APL ARPL ASL ATLH ATRL AVN BAFL BAHL BIPL
+BML BNWM BOP BWCL CEPB CHCC CNERGY COLG CPHL CSAP DCR DGKC EFERT EFUG ENGRO ENGROH EPCL FABL
+FATIMA FCCL FCEPL FFC FFL FHAM GADT GAL GATM GHGL GHNI GLAXO HALEON HASCOL HBL HCAR HGFA HINOON
+HMB HUBC HUMNL IBFL ILP IMAGE INDU INIL ISL JDWS JVDC KAPCO KEL KOHC KOSM KTML LCI LOTCHEM LPL
+LUCK MARI MCB MEBL MLCF MTL MUGHAL MUREB NATF NBP NCL NCPL NESTLE NML NPL NRL OGDC PABC PAEL
+PAKT PGLC PIBTL PIOC PKGP PKGS POL POML POWER PPL PSEL PSO PSX PTC RMPL SAZEW SCBPL SEARL SHFA
+SHJS SNGP SPWL SRVI SSGC SSOM SYS TCORP TGL THALL THCCL TPLRF1 TRG UBL UNITY UPFL WAFI YOUW'''
+EFC_SECTORS = {
+    'Energy Minerals': 'OGDC MARI PPL POL PSO',
+    'Finance': 'MEBL UBL MCB HBL NBP SCBPL ABL BAFL BAHL AKBL FABL',
+    'Process Industries': 'FFC ENGROH FATIMA EFERT',
+    'Non-Energy Minerals': 'LUCK BWCL FCCL',
+    'Consumer Non-Durables': 'PAKT NESTLE COLG UPFL ILP',
+    'Utilities': 'HUBC KEL', 'Communications': 'PTC', 'Consumer Durables': 'ATLH INDU',
+    'Technology Services': 'SYS', 'Producer Manufacturing': 'MTL'}
+NOVEL_SECTORS = {
+    'Commercial Banks': 'UBL NBP MCB BAFL BOP FABL HBL AKBL ABL BAHL',
+    'Cement': 'DGKC LUCK MLCF FCCL PIOC CHCC KOHC',
+    'Oil and Gas Marketing Companies': 'PSO WAFI SSGC SNGP',
+    'Oil and Gas Exploration Companies': 'PPL MARI OGDC POL',
+    'Textile Composite': 'NML NCL GATM ANL',
+    'Power Generation and Distribution': 'HUBC KEL KAPCO PKGP',
+    'Fertilizer': 'ENGRO FFC FATIMA',
+    'Pharmaceuticals': 'GLAXO SEARL ABOT',
+    'Refinery': 'ATRL NRL',
+    'Technology and Communication': 'PTC TRG',
+    'Food and Personal Care Products': 'FCEPL',
+    'Cable and Electrical Goods': 'PAEL',
+    'Insurance': 'AICL',
+    'Automobile Assembler': 'HCAR',
+    'Transport': 'PIBTL',
+    'Paper, Board &amp; Packaging': 'PKGS',
+    'Glass and Ceramics': 'TGL',
+}
+# State Bank of Pakistan reverse repo (ceiling) rate: first day in force, percent.
+# ADD EVERY NEW CHANGE HERE.
+RATES = '''2007-08-01:10 2008-02-01:10.5 2008-05-23:12 2008-07-30:13 2008-11-13:15 2009-04-21:14 2009-08-17:13
+2009-11-25:12.5 2010-08-02:13 2010-09-30:13.5 2010-11-30:14 2011-08-01:13.5 2011-10-10:12
+2012-08-13:10.5 2012-10-08:10 2012-12-17:9.5 2013-02-11:9.5 2013-06-24:9 2013-09-16:9.5
+2013-11-18:10 2014-11-17:9.5 2015-01-26:8.5 2015-03-24:8 2015-05-25:7 2015-09-14:6.5 2016-05-23:6.25
+2018-01-29:6.5 2018-05-28:7 2018-07-16:8 2018-10-01:9 2018-12-03:10.5 2019-02-01:10.75
+2019-04-01:11.25 2019-05-21:12.75 2019-07-17:13.75 2020-03-18:13.5 2020-03-25:12 2020-04-17:10
+2020-05-18:9 2020-06-26:8 2021-09-21:8.25 2021-11-22:9.75 2021-12-15:10.75 2022-04-08:13.25
+2022-05-24:14.75 2022-07-13:16 2022-11-28:17 2023-01-24:18 2023-03-03:21 2023-04-05:22 2023-06-27:23
+2024-06-11:21.5 2024-07-30:20.5 2024-09-13:18.5 2024-11-05:16 2024-12-17:14 2025-01-28:13
+2025-05-06:12 2025-12-16:11.5 2026-04-28:12.5 2026-10-27:13'''
+
+
+def pct_rank(values):
+    """values: {share: number}. Smallest gets 1/n, largest gets n/n, equal numbers share the average."""
+    v = {s: round(x, 12) for s, x in values.items() if x is not None}
+    order = sorted(v.values())
+    n = len(order)
+    return {s: (bisect_left(order, x) + 1 + bisect_right(order, x)) / 2 / n for s, x in v.items()}
+
+
+def best(score):
+    """highest score first; equal scores in alphabetical order"""
+    return sorted(score, key=lambda s: (-round(score[s], 9), s))
+
+
+def mean(x):
+    return fsum(x) / len(x)
+
+
+class Market:
+    def __init__(self, folder):
+        rows = lambda name: csv.DictReader(open(os.path.join(folder, name), encoding='utf-8-sig', newline=''))
+        k = {r['date']: float(r['close']) for r in rows('kse100_daily.csv') if r['close'] and r['date'] &gt;= START}
+        self.days = sorted(k)
+        self.at = {d: i for i, d in enumerate(self.days)}
+        self.kse = [k[d] for d in self.days]
+        self.kret = [0.0] + [b / a - 1 for a, b in zip(self.kse, self.kse[1:])]
+        shares = set(V8_LIST.split()) | set(' '.join(EFC_SECTORS.values()).split())
+        shares |= set(' '.join(NOVEL_SECTORS.values()).split())
+        raw = {s: {} for s in shares}
+        num = lambda t: float(t) if t else None
+        for name in ('prices_history.csv', 'prices_daily.csv'):
+            for r in rows(name):
+                s, i = r['symbol'], self.at.get(r['date'])
+                if s not in shares or i is None:
+                    continue
+                c = num(r['close'])
+                if name == 'prices_daily.csv':
+                    f = float(r['adj_factor'])
+                    traded, vol = (c / f if c else None), float(r['volume'] or 0) * f
+                else:
+                    traded, vol = num(r['close_traded']), float(r['volume_traded'] or 0)
+                if traded and traded &gt; 0:
+                    raw[s][i] = (c, traded, vol, num(r['open']), num(r['high']), num(r['low']))
+        self.n = len(self.days)
+        self.build(raw)
+        self.notices = {}
+        for r in rows('announcements.csv'):
+            t = r['title'].lower()
+            if 'financial result' in t and 'other th' not in t and r['date'] &gt;= '2021' and r['symbol'] in shares:
+                self.notices.setdefault(r['symbol'], set()).add(bisect_left(self.days, r['date']))
+        self.rate = [tuple(x.split(':')) for x in RATES.split()]
+        self.alarm = self.alarm_days()
+        self.group = {}
+        self.group_ret = {}
+
+    def build(self, raw):
+        """R = daily move, P = price index, VAL = rupees traded, OBS = number of priced days so far"""
+        self.R, self.P, self.VAL, self.OBS, self.ON, self.BAR = {}, {}, {}, {}, {}, {}
+        for s, d in raw.items():
+            R, P, VAL, OBS, ON = [0.0] * self.n, [None] * self.n, [0.0] * self.n, [0] * self.n, [0] * self.n
+            last, price, obs, bars = None, None, 0, {}
+            for i in range(self.n):
+                if i in d:
+                    c, traded, vol, o, h, l = d[i]
+                    if last is None:
+                        price = 100.0
+                    else:
+                        c0, traded0, i0 = last
+                        if c is not None and c0 is not None:
+                            r = c / c0 - 1
+                        else:
+                            r = traded / traded0 - 1
+                            day = self.days[i]
+                            limit = 0.05 if day &lt; '2020-03-01' else 0.075 if day &lt; '2023-06-01' else 0.10
+                            limit = max(limit, 1 / traded0) + 0.006
+                            if abs(r) &gt; limit * min(i - i0, 5):
+                                r = 0.0
+                        R[i] = r
+                        price = price * (1 + r)
+                    last, obs = (c, traded, i), obs + 1
+                    VAL[i] = traded * vol
+                    ON[i] = 1 if vol &gt; 0 else 0
+                    ok = c and o and h and l
+                    bars[i] = tuple(price * x / c for x in (o, h, l)) if ok else (price, price, price)
+                P[i], OBS[i] = price, obs
+            self.R[s], self.P[s], self.VAL[s] = R, P, VAL
+            self.OBS[s], self.ON[s], self.BAR[s] = OBS, ON, bars
+
+    # ---------- VERSION 8 ----------
+    def alarm_days(self):
+        on, out = False, []
+        for i in range(self.n):
+            w = self.kse[max(0, i - 20):i + 1]
+            if self.kse[i] &lt;= max(w) * 0.95:
+                on = True
+            elif on and self.kse[i] &gt; mean(w):
+                on = False
+            out.append(on)
+        return out
+
+    def top50(self, t):
+        if t not in self.group:
+            v = {}
+            for s in V8_LIST.split():
+                gone = s == 'ENGRO' and self.days[t] &gt;= '2024-11-29'
+                if not gone and self.OBS[s][t] &gt;= 253 and sum(self.ON[s][t - 19:t + 1]) &gt;= 15:
+                    v[s] = fsum(self.VAL[s][t - 119:t + 1]) / 120
+            self.group[t] = sorted(v, key=lambda s: (-round(v[s], 6), s))[:50]
+        return self.group[t]
+
+    def top50_return(self, t):
+        if t not in self.group_ret:
+            self.group_ret[t] = mean([self.R[s][t] for s in self.top50(t - 1)])
+        return self.group_ret[t]
+
+    def rate_on(self, i):
+        return float([v for d, v in self.rate if d &lt;= self.days[i]][-1])
+
+    def bad_weather(self, s):
+        return self.rate_on(s) &gt; self.rate_on(s - 126) or self.alarm[s]
+
+    def results_move(self, a, s):
+        ok = [j for j in self.notices.get(a, ()) if 0 &lt; j and j + 1 &lt;= s &lt;= j + 1 + 70]
+        if not ok:
+            return None
+        j = max(ok)
+        return fsum(self.R[a][i] - self.top50_return(i) for i in (j - 1, j, j + 1))
+
+    def version8(self, s):
+        G = self.top50(s)
+        P, R = self.P, self.R
+        M = pct_rank({a: P[a][s - 21] / P[a][s - 252] - 1 for a in G})
+        H = pct_rank({a: P[a][s] / max(p for p in P[a][s - 251:s + 1] if p) - 1 for a in G})
+        A = pct_rank({a: self.results_move(a, s) for a in G})
+        strong = {a: M[a] + H[a] + A.get(a, 0.5) for a in G}
+        order = best(strong)
+        if not self.bad_weather(s):
+            return order
+        w = range(s - 119, s + 1)
+        g = [self.top50_return(i) for i in w]
+        down = [i for i in range(s - 251, s + 1) if self.kret[i] &lt; 0]
+        k = [self.kret[i] for i in down]
+        def spread(x):
+            m = mean(x)
+            return sqrt(fsum((v - m) * (v - m) for v in x) / (len(x) - 1))
+        def slope(y, x):
+            my, mx = mean(y), mean(x)
+            return fsum((a - my) * (b - mx) for a, b in zip(y, x)) / fsum((b - mx) * (b - mx) for b in x)
+        c1 = pct_rank({a: -spread([R[a][i] for i in w]) for a in G})
+        c2 = pct_rank({a: -slope([R[a][i] for i in w], g) for a in G})
+        c3 = pct_rank({a: mean([R[a][i] for i in down]) for a in G})
+        c4 = pct_rank({a: -slope([R[a][i] for i in down], k) for a in G})
+        calm = {a: (c1[a] + c2[a] + c3[a] + c4[a]) / 4 for a in order[:15]}
+        return sorted(calm, key=lambda a: (-round(calm[a], 9), order.index(a))) + order[15:]
+
+    # ---------- EFC-5 ----------
+    def efc5(self, s):
+        months, i = [], s
+        while len(months) &lt; 6:
+            m = self.days[i][:7]
+            j = i
+            while j &gt; 0 and self.days[j - 1][:7] == m:
+                j -= 1
+            months.append((j, i))
+            i = j - 1
+        f = {}
+        for sector, names in EFC_SECTORS.items():
+            for a in names.split():
+                P = self.P[a]
+                if self.OBS[a][s] &lt; 130 or sum(self.ON[a][s - 19:s + 1]) &lt; 10:
+                    continue
+                c = [P[e] for _, e in months]
+                if None in c:
+                    continue
+                vol = [fsum(self.VAL[a][i] / P[i] for i in range(b, e + 1) if P[i]) for b, e in months[:3]]
+                bars = [self.BAR[a][i] for i in range(months[0][0], s + 1) if i in self.BAR[a]]
+                if not bars:
+                    bars = [(c[0], c[0], c[0])]
+                op = bars[0][0]
+                hi = max([x[1] for x in bars] + [c[0]])
+                lo = min([x[2] for x in bars] + [c[0]])
+                f[a] = [c[0] / c[2] - 1, c[0] / mean(c[:3]) - 1, c[0] / mean(c) - 1, c[0] / c[3] - 1,
+                        vol[0] / mean(vol) if fsum(vol) &gt; 0 else 0.0,
+                        max(0.0, (hi - max(op, c[0])) / (hi - lo)) if hi &gt; lo else 0.0]
+        for names in EFC_SECTORS.values():
+            here = [a for a in names.split() if a in f]
+            if here:
+                m = mean([f[a][3] for a in here])
+                for a in here:
+                    f[a][3] -= m
+        score = {a: [] for a in f}
+        for c, weight in enumerate((-1, -1, -1, -1, -1, 0.5)):
+            x = [f[a][c] for a in sorted(f)]
+            m = mean(x)
+            sd = sqrt(fsum((v - m) * (v - m) for v in x) / (len(x) - 1))
+            for a in f:
+                score[a].append(weight * (f[a][c] - m) / sd if sd &gt; 0 else 0.0)
+        return best({a: fsum(v) for a, v in score.items()})
+
+    # ---------- NOVEL 2.0 ----------
+    def series(self, a):
+        """Engro Corporation (ENGRO) continues as Engro Holdings (ENGROH) from 2 December 2024"""
+        if a != 'ENGRO':
+            return self.R[a], self.P[a], self.VAL[a], self.OBS[a]
+        if not hasattr(self, 'engro'):
+            c = bisect_right(self.days, '2024-11-29')
+            R = self.R['ENGRO'][:c] + self.R['ENGROH'][c:]
+            f = self.P['ENGRO'][c - 1] / 100.0
+            P = self.P['ENGRO'][:c] + [p * f for p in self.P['ENGROH'][c:]]
+            V = self.VAL['ENGRO'][:c] + self.VAL['ENGROH'][c:]
+            O = self.OBS['ENGRO'][:c] + [self.OBS['ENGRO'][c - 1] + o for o in self.OBS['ENGROH'][c:]]
+            self.engro = R, P, V, O
+        return self.engro
+
+    def novel(self, s):
+        K = self.kret
+        sector = {a: x for x, names in NOVEL_SECTORS.items() for a in names.split()}
+        D = {a: self.series(a) for a in sector}
+        U = [a for a in sorted(sector) if D[a][3][s] &gt;= 1000]
+        def part(measure, windows):
+            ranks = [pct_rank({a: measure(a, n) for a in U}) for n in windows]
+            return pct_rank({a: mean([r[a] for r in ranks]) for a in U})
+        def silent(a, n):
+            return mean([D[a][0][i] - K[i] for i in range(s - n + 1, s + 1) if abs(K[i]) &lt; 0.01])
+        def forgotten(a, n):
+            old = D[a][1][s - n]
+            return old / D[a][1][s - 250] if old else None
+        def flow(a, n):
+            w = range(s - n + 1, s + 1)
+            x = [(round(D[a][0][i] - K[i], 12), D[a][2][i]) for i in w]
+            return fsum(v if d &gt; 0 else -v if d &lt; 0 else 0.0 for d, v in x) / fsum(v for _, v in x)
+        S = part(silent, (125, 250, 375))
+        F = part(forgotten, (500, 750, 1000))
+        gap = []
+        for n in (42, 63, 126):
+            gain = pct_rank({a: D[a][1][s] / D[a][1][s - n] for a in U})
+            money = pct_rank({a: flow(a, n) for a in U})
+            gap.append({a: gain[a] - money[a] for a in U})
+        N = pct_rank({a: mean([g[a] for g in gap]) for a in U})
+        tide = {}
+        for a in U:
+            peers = [b for b in sorted(sector) if sector[b] == sector[a] and b != a]
+            if peers:
+                x = 1.0
+                for i in range(s - 62, s + 1):
+                    x = x * (1 + mean([D[b][0][i] for b in peers]))
+                tide[a] = x
+        T = pct_rank(tide)
+        score = {a: round((S[a] + F[a] + N[a] + T[a]) / 4 * 100, 6) for a in T}
+        after = self.days[s] &gt;= '2024-11-29'
+        return ['ENGROH' if a == 'ENGRO' and after else a for a in best(score)]
+
+
+FORMULAS = (('Version 8', 'version8'), ('EFC-5', 'efc5'), ('Novel 2.0', 'novel'))
+
+
+def all_months(m, name, first='2014-12', last='2026-11'):
+    """one text line per month: signal day, then the five shares in order"""
+    out = []
+    for i in range(m.n - 1):
+        if m.days[i][:7] != m.days[i + 1][:7] and first &lt;= m.days[i][:7] &lt;= last:
+            out.append(m.days[i] + ' ' + ' '.join(getattr(m, name)(i)[:5]))
+    return out
+
+
+EXPECTED = {
+    'version8': 'c63cb7a7833d13e02671cab029623428813b4b152f527742477cb9964a64a06f',
+    'efc5': '9401561141d13c594d55dc3638109889ae34505f0b2ea2d0512251277ce97c07',
+    'novel': '4a6065def74e716bccb3940e94e4774d822f8e21d2fdb5fc8bda602b1a379316',
+}
+
+if __name__ == '__main__':
+    if len(sys.argv) &lt; 3 or sys.argv[1] not in ('picks', 'check'):
+        sys.exit(__doc__)
+    market = Market(sys.argv[2])
+    if sys.argv[1] == 'picks':
+        day = sys.argv[3] if len(sys.argv) &gt; 3 else market.days[-1]
+        if day not in market.at:
+            sys.exit(day + ' is not a trading day in the data')
+        print('Signal day', day, '| weather', 'BAD' if market.bad_weather(market.at[day]) else 'GOOD')
+        for title, name in FORMULAS:
+            r = getattr(market, name)(market.at[day])
+            print(title.ljust(10), 'BUY', ' '.join(r[:5]).ljust(36), 'RESERVE', ' '.join(r[5:10]))
+    else:
+        for title, name in FORMULAS:
+            code = hashlib.sha256('\n'.join(all_months(market, name)).encode()).hexdigest()
+            print(title.ljust(10), 'PASS' if code == EXPECTED[name] else 'FAIL', code)
+</pre></article></main>
+<div class="strip"></div><footer class="foot"><div class="wrap"><p><b>Research only, not investment advice.</b> None of the three formulas is proven on future months. Past results say little about the next month, and you can lose money.</p><p>Results count price changes only, without cash dividends. The KSE-100 includes them. Share data: pyPSX. Index data: EODHD. The program and all notes are on <a href="https://github.com/inertia026/eternal-wealth-formula">GitHub</a>.</p></div></footer><script src="assets/pixels.js"></script></body></html>
