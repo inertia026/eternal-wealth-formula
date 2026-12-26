@@ -68,9 +68,9 @@
   "EFERT": {
    "answers": {
     "news": {
-     "score": 0,
-     "fact": "No big company news in December.",
-     "source": ""
+     "score": 1,
+     "fact": "From 29 December dealers pay it Rs 41 more for each bag of urea, while the shop price stays the same. One report says so.",
+     "source": "https://propakistani.pk/2026/12/22/engro-fertilizers-cuts-dealer-margins-on-urea/"
     },
     "profits": {
      "score": 1,
@@ -93,7 +93,7 @@
      "source": "https://propakistani.pk/2026/12/12/urea-gets-more-expensive-for-farmers/"
     }
    },
-   "why": "Its price is 12% above its 200-day average, the strongest trend in the pool, and the market liked its last results. Profit is up 14% this year. Engro Fertilizers raised its urea price in November while the country's unsold stock was shrinking.",
+   "why": "Its price is 12% above its 200-day average, the strongest trend in the pool, and the market liked its last results. Profit is up 14% this year. It raised its urea price in November and again from 29 December, while the country's unsold stock was shrinking.",
    "risk": "It still holds most of the unsold urea. If farmers buy less, it may have to give discounts again."
   },
   "ENGROH": {

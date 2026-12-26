@@ -3,7 +3,7 @@
  "news": {
   "ABOT": 3,
   "ANL": -1,
-  "EFERT": 2,
+  "EFERT": 3,
   "ENGROH": 2,
   "FATIMA": -1,
   "KEL": -8,
@@ -42,7 +42,7 @@
  "total": {
   "ABOT": 29.7,
   "ANL": 3.8,
-  "EFERT": 26.1,
+  "EFERT": 27.1,
   "ENGROH": 25.5,
   "FATIMA": 15.1,
   "KEL": 3.5,

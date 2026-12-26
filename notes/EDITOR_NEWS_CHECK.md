@@ -12,7 +12,7 @@ M = this month in Pakistan (`TZ=Asia/Karachi date +%Y-%m`). In `docs/data/editor
 
 ## 2. Research every company in the sheet, and no other company
 
-The sheet lists each share with its name, sector, facts and points. Use web search and read the articles. Look mainly at the last 60 days, and never use anything dated after the check. Search each company on its own, then its sector and government decisions.
+The sheet lists each share with its name, sector, facts and points. Use web search and read the articles. Look mainly at the last 60 days, and never use anything dated after the check. Search each company on its own, at least twice: once for its latest results and once for the newest news with this month and last month in the search. Then search its sector and government decisions. In the cloud most news sites cannot be opened. That is fine: use what the search results clearly state, and check important facts with a second search.
 
 Give five answers for each company. Each has a `score` from -2 to 2, a `fact` of one or two sentences (10 to 320 letters) and a `source`.
 
