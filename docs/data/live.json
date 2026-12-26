@@ -91,7 +91,7 @@
        "name": "Pakistan Oilfields Limited",
        "sector": "Oil and Gas Exploration Companies",
        "symbol": "POL",
-       "why": "Strength no. 10 of 50, calm no. 1 of 15"
+       "why": "Strength no. 9 of 50, calm no. 1 of 15"
       },
       {
        "name": "MCB Bank Limited",
@@ -103,32 +103,32 @@
        "name": "Oil & Gas Development Company Limited",
        "sector": "Oil and Gas Exploration Companies",
        "symbol": "OGDC",
-       "why": "Strength no. 13 of 50, calm no. 3 of 15"
+       "why": "Strength no. 11 of 50, calm no. 3 of 15"
       },
       {
        "name": "Meezan Bank Limited",
        "sector": "Commercial Banks",
        "symbol": "MEBL",
-       "why": "Strength no. 3 of 50, calm no. 4 of 15"
+       "why": "Strength no. 2 of 50, calm no. 4 of 15"
       },
       {
        "name": "Fauji Fertilizer Company Limited",
        "sector": "Fertilizer",
        "symbol": "FFC",
-       "why": "Strength no. 12 of 50, calm no. 5 of 15"
+       "why": "Strength no. 13 of 50, calm no. 5 of 15"
       }
      ],
      "reserve": [
-      "ATRL",
       "HUBC",
       "FCEPL",
       "ENGROH",
-      "ILP"
+      "ILP",
+      "CNERGY"
      ]
     }
    },
    "month": "2026-12",
-   "notices_missing": 26,
+   "notices_missing": 0,
    "result": {
     "avg": {
      "efc": -4.38,
@@ -314,7 +314,7 @@
        "name": "Millat Tractors Limited",
        "sector": "Automobile Assembler",
        "symbol": "MTL",
-       "why": "Strength no. 11 of 50, calm no. 1 of 15"
+       "why": "Strength no. 8 of 50, calm no. 1 of 15"
       },
       {
        "name": "Pakistan Oilfields Limited",
@@ -332,7 +332,7 @@
        "name": "Mari Energies Limited",
        "sector": "Oil and Gas Exploration Companies",
        "symbol": "MARI",
-       "why": "Strength no. 14 of 50, calm no. 4 of 15"
+       "why": "Strength no. 11 of 50, calm no. 4 of 15"
       },
       {
        "name": "MCB Bank Limited",
@@ -343,15 +343,15 @@
      ],
      "reserve": [
       "FFC",
-      "BAFL",
       "MEBL",
       "HUBC",
-      "ENGROH"
+      "ENGROH",
+      "FCEPL"
      ]
     }
    },
    "month": "2027-01",
-   "notices_missing": 26,
+   "notices_missing": 0,
    "signal": "2026-12-24",
    "status": "PREVIEW",
    "weather": {
@@ -364,11 +364,11 @@
    }
   }
  ],
- "note": "pyPSX daily limit reached",
+ "note": "",
  "rate": {
   "checked": "2026-12-26",
   "since": "2026-10-27",
   "value": 13.0
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }
