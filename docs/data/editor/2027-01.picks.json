@@ -1,58 +1,42 @@
 {
  "month": "2027-01",
- "news": {
-  "ABOT": 3,
-  "ANL": -1,
-  "EFERT": 3,
-  "ENGROH": 2,
-  "FATIMA": -1,
-  "KEL": -8,
-  "MARI": 3,
-  "MCB": 1,
-  "MTL": 1,
-  "OGDC": 3,
-  "POL": 4,
-  "PPL": 2,
-  "PTC": 0,
-  "UBL": -3
- },
- "news_checked": "2026-12-27",
+ "news": {},
+ "news_checked": null,
  "picks": [
   "POL",
   "ABOT",
   "EFERT",
   "ENGROH",
-  "MTL"
+  "NCL"
  ],
- "removed": {
-  "KEL": "no accounts published for 270 days"
- },
+ "removed": {},
  "reserve": [
-  "MARI",
-  "FATIMA",
+  "MTL",
   "UBL",
+  "FATIMA",
+  "KEL",
   "MCB",
   "OGDC",
+  "MARI",
   "PPL",
-  "PTC",
-  "ANL"
+  "PTC"
  ],
- "signal": "2026-12-24",
- "status": "PREVIEW",
+ "signal": "2026-12-31",
+ "status": "FINAL",
  "total": {
-  "ABOT": 29.7,
-  "ANL": 3.8,
-  "EFERT": 27.1,
-  "ENGROH": 25.5,
-  "FATIMA": 15.1,
-  "KEL": 3.5,
-  "MARI": 15.3,
-  "MCB": 12.9,
-  "MTL": 20.5,
-  "OGDC": 10.6,
-  "POL": 33.9,
-  "PPL": 9.5,
-  "PTC": 7.5,
-  "UBL": 14.1
+  "ABOT": 27.6,
+  "EFERT": 22.4,
+  "ENGROH": 20.2,
+  "FATIMA": 14.4,
+  "KEL": 14.0,
+  "MARI": 8.1,
+  "MCB": 12.7,
+  "MTL": 17.1,
+  "NCL": 20.0,
+  "OGDC": 10.9,
+  "POL": 29.0,
+  "PPL": 7.4,
+  "PTC": 0.8,
+  "UBL": 15.5
  }
 }

@@ -9,7 +9,7 @@
      "sales": 10.4,
      "year": "2026"
     },
-    "dividend": 14.2,
+    "dividend": 14.3,
     "latest": {
      "announced": "2026-10-20",
      "better": true,
@@ -20,11 +20,11 @@
      "months": 3
     },
     "loss": false,
-    "month": 6.1,
+    "month": 5.6,
     "pe": 5.5,
     "results": -0.2,
     "stale": false,
-    "trend": 3.2
+    "trend": 2.9
    },
    "formulas": {
     "novel": 3,
@@ -33,9 +33,9 @@
    "name": "Pakistan Oilfields Limited",
    "points": {
     "agree": 10.0,
-    "numbers": 29.9,
+    "numbers": 29.0,
     "place": 7.5,
-    "results": 5.5,
+    "results": 4.5,
     "trend": 6.9
    },
    "sector": "Oil and Gas Exploration Companies",
@@ -49,7 +49,7 @@
      "sales": 10.6,
      "year": "2025"
     },
-    "dividend": 3.9,
+    "dividend": 3.8,
     "latest": {
      "announced": "2026-10-27",
      "better": true,
@@ -60,22 +60,22 @@
      "months": 9
     },
     "loss": false,
-    "month": 0.8,
-    "pe": 10.9,
+    "month": 3.5,
+    "pe": 11.0,
     "results": 1.6,
     "stale": false,
-    "trend": 9.4
+    "trend": 10.9
    },
    "formulas": {
-    "novel": 2
+    "novel": 1
    },
    "name": "Abbott Laboratories (Pakistan) Limited",
    "points": {
     "agree": 0.0,
-    "numbers": 26.7,
-    "place": 7.5,
-    "results": 10.0,
-    "trend": 9.2
+    "numbers": 27.6,
+    "place": 10.0,
+    "results": 9.1,
+    "trend": 8.5
    },
    "sector": "Pharmaceuticals",
    "symbol": "ABOT"
@@ -99,11 +99,11 @@
      "months": 9
     },
     "loss": false,
-    "month": 3.7,
-    "pe": 12.2,
+    "month": 2.2,
+    "pe": 12.1,
     "results": 1.3,
     "stale": false,
-    "trend": 12.2
+    "trend": 11.8
    },
    "formulas": {
     "v8": 3
@@ -111,10 +111,10 @@
    "name": "Engro Fertilizers Limited",
    "points": {
     "agree": 0.0,
-    "numbers": 24.1,
+    "numbers": 22.4,
     "place": 5.0,
-    "results": 9.1,
-    "trend": 10.0
+    "results": 8.2,
+    "trend": 9.2
    },
    "sector": "Fertilizer",
    "symbol": "EFERT"
@@ -137,25 +137,64 @@
      "months": 3
     },
     "loss": false,
-    "month": -2.4,
-    "pe": 5.6,
+    "month": 0.7,
+    "pe": 5.7,
     "results": null,
     "stale": false,
-    "trend": 8.3
+    "trend": 10.4
    },
    "formulas": {
-    "novel": 1
+    "novel": 2
    },
    "name": "Engro Holdings Limited",
    "points": {
     "agree": 0.0,
-    "numbers": 23.5,
-    "place": 10.0,
+    "numbers": 20.2,
+    "place": 7.5,
     "results": 5.0,
-    "trend": 8.5
+    "trend": 7.7
    },
    "sector": "Holding company",
    "symbol": "ENGROH"
+  },
+  {
+   "facts": {
+    "accounts": {
+     "debt": 214.9,
+     "roe": 3.6,
+     "sales": -3.9,
+     "year": "2025"
+    },
+    "dividend": 8.8,
+    "latest": {
+     "announced": "2026-10-21",
+     "better": true,
+     "change": 235,
+     "end": "2026-09-30",
+     "loss": false,
+     "loss_before": false,
+     "months": 3
+    },
+    "loss": false,
+    "month": -3.0,
+    "pe": 3.9,
+    "results": 20.6,
+    "stale": false,
+    "trend": 15.6
+   },
+   "formulas": {
+    "novel": 5
+   },
+   "name": "Nishat Chunian Limited",
+   "points": {
+    "agree": 0.0,
+    "numbers": 20.0,
+    "place": 0.0,
+    "results": 10.0,
+    "trend": 10.0
+   },
+   "sector": "Textile Composite",
+   "symbol": "NCL"
   },
   {
    "facts": {
@@ -176,11 +215,11 @@
      "months": 3
     },
     "loss": false,
-    "month": -0.8,
-    "pe": 14.1,
+    "month": -1.3,
+    "pe": 14.0,
     "results": -2.6,
     "stale": false,
-    "trend": 3.3
+    "trend": 2.5
    },
    "formulas": {
     "v8": 1
@@ -188,10 +227,10 @@
    "name": "Millat Tractors Limited",
    "points": {
     "agree": 0.0,
-    "numbers": 19.5,
+    "numbers": 17.1,
     "place": 10.0,
-    "results": 1.8,
-    "trend": 7.7
+    "results": 0.9,
+    "trend": 6.2
    },
    "sector": "Automobile Assembler",
    "symbol": "MTL"
@@ -202,7 +241,7 @@
      "roe": 25.7,
      "year": "2025"
     },
-    "dividend": 10.9,
+    "dividend": 10.6,
     "latest": {
      "announced": "2026-10-16",
      "better": true,
@@ -213,11 +252,11 @@
      "months": 9
     },
     "loss": false,
-    "month": -31.4,
-    "pe": 5.1,
+    "month": -29.1,
+    "pe": 5.2,
     "results": -0.2,
     "stale": false,
-    "trend": -28.4
+    "trend": -26.4
    },
    "formulas": {
     "efc": 1
@@ -225,10 +264,10 @@
    "name": "United Bank Limited",
    "points": {
     "agree": 0.0,
-    "numbers": 17.1,
+    "numbers": 15.5,
     "place": 10.0,
-    "results": 6.4,
-    "trend": 0.8
+    "results": 5.5,
+    "trend": 0.0
    },
    "sector": "Commercial Banks",
    "symbol": "UBL"
@@ -252,11 +291,11 @@
      "months": 9
     },
     "loss": false,
-    "month": -0.4,
-    "pe": 9.2,
+    "month": -2.2,
+    "pe": 9.1,
     "results": 0.8,
     "stale": false,
-    "trend": 0.7
+    "trend": -0.7
    },
    "formulas": {
     "novel": 4
@@ -264,89 +303,13 @@
    "name": "Fatima Fertilizer Company Limited",
    "points": {
     "agree": 0.0,
-    "numbers": 16.1,
+    "numbers": 14.4,
     "place": 2.5,
-    "results": 8.2,
-    "trend": 5.4
-   },
-   "sector": "Fertilizer",
-   "symbol": "FATIMA"
-  },
-  {
-   "facts": {
-    "accounts": {
-     "debt": 2.7,
-     "roe": 27.0,
-     "sales": 8.2,
-     "year": "2026"
-    },
-    "dividend": 4.0,
-    "latest": {
-     "announced": "2026-10-29",
-     "better": true,
-     "change": 37,
-     "end": "2026-09-30",
-     "loss": false,
-     "loss_before": false,
-     "months": 3
-    },
-    "loss": false,
-    "month": -7.1,
-    "pe": 8.7,
-    "results": -1.6,
-    "stale": false,
-    "trend": 2.1
-   },
-   "formulas": {
-    "v8": 4
-   },
-   "name": "Mari Energies Limited",
-   "points": {
-    "agree": 0.0,
-    "numbers": 12.3,
-    "place": 2.5,
-    "results": 3.6,
-    "trend": 6.2
-   },
-   "sector": "Oil and Gas Exploration Companies",
-   "symbol": "MARI"
-  },
-  {
-   "facts": {
-    "accounts": {
-     "roe": 17.2,
-     "year": "2025"
-    },
-    "dividend": 9.4,
-    "latest": {
-     "announced": "2026-10-22",
-     "better": false,
-     "change": 0,
-     "end": "2026-09-30",
-     "loss": false,
-     "loss_before": false,
-     "months": 9
-    },
-    "loss": false,
-    "month": -4.7,
-    "pe": 7.8,
-    "results": 0.8,
-    "stale": false,
-    "trend": -3.0
-   },
-   "formulas": {
-    "v8": 5
-   },
-   "name": "MCB Bank Limited",
-   "points": {
-    "agree": 0.0,
-    "numbers": 11.9,
-    "place": 0.0,
     "results": 7.3,
     "trend": 4.6
    },
-   "sector": "Commercial Banks",
-   "symbol": "MCB"
+   "sector": "Fertilizer",
+   "symbol": "FATIMA"
   },
   {
    "facts": {
@@ -358,20 +321,20 @@
     },
     "dividend": 0.0,
     "loss": false,
-    "month": -11.6,
+    "month": -10.4,
     "pe": null,
     "results": null,
     "stale": true,
-    "trend": -24.1
+    "trend": -23.6
    },
    "formulas": {
-    "efc": 3
+    "efc": 2
    },
    "name": "K-Electric Limited",
    "points": {
     "agree": 0.0,
-    "numbers": 11.5,
-    "place": 5.0,
+    "numbers": 14.0,
+    "place": 7.5,
     "results": 5.0,
     "trend": 1.5
    },
@@ -381,32 +344,108 @@
   {
    "facts": {
     "accounts": {
+     "roe": 17.2,
+     "year": "2025"
+    },
+    "dividend": 9.2,
+    "latest": {
+     "announced": "2026-10-22",
+     "better": false,
+     "change": 0,
+     "end": "2026-09-30",
+     "loss": false,
+     "loss_before": false,
+     "months": 9
+    },
+    "loss": false,
+    "month": -3.4,
+    "pe": 8.0,
+    "results": 0.8,
+    "stale": false,
+    "trend": -1.5
+   },
+   "formulas": {
+    "v8": 4
+   },
+   "name": "MCB Bank Limited",
+   "points": {
+    "agree": 0.0,
+    "numbers": 12.7,
+    "place": 2.5,
+    "results": 6.4,
+    "trend": 3.8
+   },
+   "sector": "Commercial Banks",
+   "symbol": "MCB"
+  },
+  {
+   "facts": {
+    "accounts": {
      "debt": 0.1,
      "roe": 16.0,
      "sales": 12.0,
      "year": "2026"
     },
-    "dividend": 6.6,
+    "dividend": 6.8,
     "loss": false,
-    "month": -10.4,
+    "month": -11.3,
     "pe": null,
     "results": -1.1,
     "stale": false,
-    "trend": -10.2
+    "trend": -11.8
    },
    "formulas": {
-    "efc": 5
+    "efc": 3
    },
    "name": "Oil & Gas Development Company Limited",
    "points": {
     "agree": 0.0,
-    "numbers": 7.6,
-    "place": 0.0,
-    "results": 4.5,
-    "trend": 3.1
+    "numbers": 10.9,
+    "place": 5.0,
+    "results": 3.6,
+    "trend": 2.3
    },
    "sector": "Oil and Gas Exploration Companies",
    "symbol": "OGDC"
+  },
+  {
+   "facts": {
+    "accounts": {
+     "debt": 2.7,
+     "roe": 27.0,
+     "sales": 8.2,
+     "year": "2026"
+    },
+    "dividend": 4.1,
+    "latest": {
+     "announced": "2026-10-29",
+     "better": true,
+     "change": 37,
+     "end": "2026-09-30",
+     "loss": false,
+     "loss_before": false,
+     "months": 3
+    },
+    "loss": false,
+    "month": -8.4,
+    "pe": 8.6,
+    "results": -1.6,
+    "stale": false,
+    "trend": 0.9
+   },
+   "formulas": {
+    "v8": 5
+   },
+   "name": "Mari Energies Limited",
+   "points": {
+    "agree": 0.0,
+    "numbers": 8.1,
+    "place": 0.0,
+    "results": 2.7,
+    "trend": 5.4
+   },
+   "sector": "Oil and Gas Exploration Companies",
+   "symbol": "MARI"
   },
   {
    "facts": {
@@ -416,7 +455,7 @@
      "sales": -16.0,
      "year": "2025"
     },
-    "dividend": 6.0,
+    "dividend": 6.1,
     "latest": {
      "announced": "2026-10-29",
      "better": true,
@@ -427,11 +466,11 @@
      "months": 3
     },
     "loss": false,
-    "month": -10.8,
-    "pe": 5.3,
+    "month": -10.5,
+    "pe": 5.2,
     "results": -1.8,
     "stale": false,
-    "trend": -10.5
+    "trend": -11.5
    },
    "formulas": {
     "efc": 4
@@ -439,10 +478,10 @@
    "name": "Pakistan Petroleum Limited",
    "points": {
     "agree": 0.0,
-    "numbers": 7.5,
+    "numbers": 7.4,
     "place": 2.5,
-    "results": 2.7,
-    "trend": 2.3
+    "results": 1.8,
+    "trend": 3.1
    },
    "sector": "Oil and Gas Exploration Companies",
    "symbol": "PPL"
@@ -466,66 +505,27 @@
      "months": 9
     },
     "loss": false,
-    "month": -7.3,
-    "pe": 33.3,
+    "month": -2.2,
+    "pe": 36.0,
     "results": -12.0,
     "stale": false,
-    "trend": -29.9
+    "trend": -23.9
    },
    "formulas": {
-    "efc": 2
+    "efc": 5
    },
    "name": "Pakistan Telecommunication Company Ltd",
    "points": {
     "agree": 0.0,
-    "numbers": 7.5,
-    "place": 7.5,
+    "numbers": 0.8,
+    "place": 0.0,
     "results": 0.0,
-    "trend": 0.0
+    "trend": 0.8
    },
    "sector": "Technology and Communication",
    "symbol": "PTC"
-  },
-  {
-   "facts": {
-    "accounts": {
-     "debt": 54.0,
-     "roe": 4.7,
-     "sales": 10.5,
-     "year": "2025"
-    },
-    "dividend": 0.0,
-    "latest": {
-     "announced": "2026-10-27",
-     "better": false,
-     "change": -13,
-     "end": "2026-09-30",
-     "loss": false,
-     "loss_before": false,
-     "months": 3
-    },
-    "loss": false,
-    "month": -3.6,
-    "pe": null,
-    "results": -3.2,
-    "stale": false,
-    "trend": -7.0
-   },
-   "formulas": {
-    "novel": 5
-   },
-   "name": "Azgard Nine Limited",
-   "points": {
-    "agree": 0.0,
-    "numbers": 4.8,
-    "place": 0.0,
-    "results": 0.9,
-    "trend": 3.8
-   },
-   "sector": "Textile Composite",
-   "symbol": "ANL"
   }
  ],
- "signal": "2026-12-24",
- "status": "PREVIEW"
+ "signal": "2026-12-31",
+ "status": "FINAL"
 }

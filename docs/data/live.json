@@ -1,5 +1,5 @@
 {
- "data_to": "2026-12-24",
+ "data_to": "2026-12-31",
  "months": [
   {
    "lists": {
@@ -131,27 +131,27 @@
    "notices_missing": 0,
    "result": {
     "avg": {
-     "efc": -4.38,
-     "novel": -3.37,
-     "v8": -2.34
+     "efc": -2.79,
+     "novel": -2.53,
+     "v8": -2.04
     },
     "buy": "2026-12-01",
-    "end": "2026-12-24",
+    "end": "2026-12-31",
     "final": false,
-    "kse": -5.83,
+    "kse": -5.25,
     "net": {
-     "efc": -4.76,
-     "novel": -3.76,
-     "v8": -2.73
+     "efc": -3.18,
+     "novel": -2.92,
+     "v8": -2.43
     },
     "rows": {
      "efc": [
       {
-       "ret": -9.52,
+       "ret": -2.22,
        "symbol": "PTC"
       },
       {
-       "ret": 5.77,
+       "ret": 5.65,
        "symbol": "POL"
       },
       {
@@ -159,55 +159,55 @@
        "symbol": "KEL"
       },
       {
-       "ret": 1.66,
+       "ret": 3.51,
        "symbol": "SYS"
       },
       {
-       "ret": -9.4,
+       "ret": -10.5,
        "symbol": "PPL"
       }
      ],
      "novel": [
       {
-       "ret": -1.04,
+       "ret": -2.24,
        "symbol": "FATIMA"
       },
       {
-       "ret": 5.77,
+       "ret": 5.65,
        "symbol": "POL"
       },
       {
-       "ret": -7.12,
+       "ret": -1.79,
        "symbol": "GATM"
       },
       {
-       "ret": -3.95,
+       "ret": -4.91,
        "symbol": "ANL"
       },
       {
-       "ret": -10.53,
+       "ret": -9.35,
        "symbol": "KOHC"
       }
      ],
      "v8": [
       {
-       "ret": 5.77,
+       "ret": 5.65,
        "symbol": "POL"
       },
       {
-       "ret": -4.95,
+       "ret": -3.4,
        "symbol": "MCB"
       },
       {
-       "ret": -9.61,
+       "ret": -11.3,
        "symbol": "OGDC"
       },
       {
-       "ret": -2.48,
+       "ret": -0.75,
        "symbol": "MEBL"
       },
       {
-       "ret": -0.45,
+       "ret": -0.4,
        "symbol": "FFC"
       }
      ]
@@ -232,13 +232,7 @@
        "name": "United Bank Limited",
        "sector": "Commercial Banks",
        "symbol": "UBL",
-       "why": "-28% in two months"
-      },
-      {
-       "name": "Pakistan Telecommunication Company Ltd",
-       "sector": "Technology and Communication",
-       "symbol": "PTC",
-       "why": "-11% in two months"
+       "why": "-26% in two months"
       },
       {
        "name": "K-Electric Limited",
@@ -247,65 +241,71 @@
        "why": "-8% in two months"
       },
       {
-       "name": "Pakistan Petroleum Limited",
-       "sector": "Oil and Gas Exploration Companies",
-       "symbol": "PPL",
-       "why": "-7% in two months"
-      },
-      {
        "name": "Oil & Gas Development Company Limited",
        "sector": "Oil and Gas Exploration Companies",
        "symbol": "OGDC",
-       "why": "-9% in two months"
+       "why": "-11% in two months"
+      },
+      {
+       "name": "Pakistan Petroleum Limited",
+       "sector": "Oil and Gas Exploration Companies",
+       "symbol": "PPL",
+       "why": "-8% in two months"
+      },
+      {
+       "name": "Pakistan Telecommunication Company Ltd",
+       "sector": "Technology and Communication",
+       "symbol": "PTC",
+       "why": "-4% in two months"
       }
      ],
      "reserve": [
       "UPFL",
-      "ILP",
-      "INDU",
+      "HBL",
+      "PSO",
       "ATLH",
-      "HBL"
+      "INDU"
      ]
     },
     "novel": {
      "picks": [
       {
-       "name": "Engro Holdings Limited",
-       "sector": "Holding company",
-       "symbol": "ENGROH",
-       "why": "+12% in 3 months, +77% in the 2 years before last year"
-      },
-      {
        "name": "Abbott Laboratories (Pakistan) Limited",
        "sector": "Pharmaceuticals",
        "symbol": "ABOT",
-       "why": "+10% in 3 months, +122% in the 2 years before last year"
+       "why": "+14% in 3 months, +134% in the 2 years before last year"
+      },
+      {
+       "name": "Engro Holdings Limited",
+       "sector": "Holding company",
+       "symbol": "ENGROH",
+       "why": "+16% in 3 months, +94% in the 2 years before last year"
       },
       {
        "name": "Pakistan Oilfields Limited",
        "sector": "Oil and Gas Exploration Companies",
        "symbol": "POL",
-       "why": "-6% in 3 months, +36% in the 2 years before last year"
+       "why": "-7% in 3 months, +38% in the 2 years before last year"
       },
       {
        "name": "Fatima Fertilizer Company Limited",
        "sector": "Fertilizer",
        "symbol": "FATIMA",
-       "why": "+1% in 3 months, +316% in the 2 years before last year"
+       "why": "-1% in 3 months, +357% in the 2 years before last year"
       },
       {
-       "name": "Azgard Nine Limited",
+       "name": "Nishat Chunian Limited",
        "sector": "Textile Composite",
-       "symbol": "ANL",
-       "why": "-2% in 3 months, +29% in the 2 years before last year"
+       "symbol": "NCL",
+       "why": "+17% in 3 months, +66% in the 2 years before last year"
       }
      ],
      "reserve": [
+      "ANL",
       "BAFL",
-      "FFC",
       "MCB",
-      "SEARL",
-      "PPL"
+      "KAPCO",
+      "FFC"
      ]
     },
     "v8": {
@@ -314,7 +314,7 @@
        "name": "Millat Tractors Limited",
        "sector": "Automobile Assembler",
        "symbol": "MTL",
-       "why": "Strength no. 8 of 50, calm no. 1 of 15"
+       "why": "Strength no. 11 of 50, calm no. 1 of 15"
       },
       {
        "name": "Pakistan Oilfields Limited",
@@ -329,16 +329,16 @@
        "why": "Strength no. 10 of 50, calm no. 3 of 15"
       },
       {
-       "name": "Mari Energies Limited",
-       "sector": "Oil and Gas Exploration Companies",
-       "symbol": "MARI",
-       "why": "Strength no. 11 of 50, calm no. 4 of 15"
-      },
-      {
        "name": "MCB Bank Limited",
        "sector": "Commercial Banks",
        "symbol": "MCB",
-       "why": "Strength no. 5 of 50, calm no. 5 of 15"
+       "why": "Strength no. 5 of 50, calm no. 4 of 15"
+      },
+      {
+       "name": "Mari Energies Limited",
+       "sector": "Oil and Gas Exploration Companies",
+       "symbol": "MARI",
+       "why": "Strength no. 15 of 50, calm no. 5 of 15"
       }
      ],
      "reserve": [
@@ -351,13 +351,13 @@
     }
    },
    "month": "2027-01",
-   "notices_missing": 0,
-   "signal": "2026-12-24",
-   "status": "PREVIEW",
+   "result": null,
+   "signal": "2026-12-31",
+   "status": "FINAL",
    "weather": {
     "alarm": true,
     "bad": true,
-    "below_high": -6.08,
+    "below_high": -4.99,
     "rate": 13.0,
     "rate_before": 12.5,
     "rate_up": true
@@ -366,9 +366,9 @@
  ],
  "note": "",
  "rate": {
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "since": "2026-10-27",
   "value": 13.0
  },
- "updated": "2026-12-27"
+ "updated": "2027-01-01"
 }
