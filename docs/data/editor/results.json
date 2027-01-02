@@ -19,32 +19,32 @@
    "ANL"
   ],
   "result": {
-   "avg": -1.95,
+   "avg": -1.59,
    "buy": "2026-12-01",
-   "end": "2026-12-31",
-   "final": false,
-   "kse": -5.25,
-   "net": -2.34,
-   "pool": -3.7,
+   "end": "2027-01-01",
+   "final": true,
+   "kse": -4.94,
+   "net": -1.99,
+   "pool": -3.42,
    "rows": [
     {
-     "ret": 5.65,
+     "ret": 6.28,
      "symbol": "POL"
     },
     {
-     "ret": -2.24,
+     "ret": -2.0,
      "symbol": "FATIMA"
     },
     {
-     "ret": -3.4,
+     "ret": -3.44,
      "symbol": "MCB"
     },
     {
-     "ret": -9.35,
+     "ret": -9.38,
      "symbol": "KOHC"
     },
     {
-     "ret": -0.4,
+     "ret": 0.58,
      "symbol": "FFC"
     }
    ]

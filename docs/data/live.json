@@ -1,5 +1,5 @@
 {
- "data_to": "2026-12-31",
+ "data_to": "2027-01-01",
  "months": [
   {
    "lists": {
@@ -131,27 +131,27 @@
    "notices_missing": 0,
    "result": {
     "avg": {
-     "efc": -2.79,
-     "novel": -2.53,
-     "v8": -2.04
+     "efc": -2.56,
+     "novel": -2.19,
+     "v8": -1.62
     },
     "buy": "2026-12-01",
-    "end": "2026-12-31",
-    "final": false,
-    "kse": -5.25,
+    "end": "2027-01-01",
+    "final": true,
+    "kse": -4.94,
     "net": {
-     "efc": -3.18,
-     "novel": -2.92,
-     "v8": -2.43
+     "efc": -2.95,
+     "novel": -2.58,
+     "v8": -2.02
     },
     "rows": {
      "efc": [
       {
-       "ret": -2.22,
+       "ret": -0.65,
        "symbol": "PTC"
       },
       {
-       "ret": 5.65,
+       "ret": 6.28,
        "symbol": "POL"
       },
       {
@@ -159,55 +159,55 @@
        "symbol": "KEL"
       },
       {
-       "ret": 3.51,
+       "ret": 2.69,
        "symbol": "SYS"
       },
       {
-       "ret": -10.5,
+       "ret": -10.74,
        "symbol": "PPL"
       }
      ],
      "novel": [
       {
-       "ret": -2.24,
+       "ret": -2.0,
        "symbol": "FATIMA"
       },
       {
-       "ret": 5.65,
+       "ret": 6.28,
        "symbol": "POL"
       },
       {
-       "ret": -1.79,
+       "ret": -1.88,
        "symbol": "GATM"
       },
       {
-       "ret": -4.91,
+       "ret": -3.95,
        "symbol": "ANL"
       },
       {
-       "ret": -9.35,
+       "ret": -9.38,
        "symbol": "KOHC"
       }
      ],
      "v8": [
       {
-       "ret": 5.65,
+       "ret": 6.28,
        "symbol": "POL"
       },
       {
-       "ret": -3.4,
+       "ret": -3.44,
        "symbol": "MCB"
       },
       {
-       "ret": -11.3,
+       "ret": -10.86,
        "symbol": "OGDC"
       },
       {
-       "ret": -0.75,
+       "ret": -0.68,
        "symbol": "MEBL"
       },
       {
-       "ret": -0.4,
+       "ret": 0.58,
        "symbol": "FFC"
       }
      ]
@@ -370,5 +370,5 @@
   "since": "2026-10-27",
   "value": 13.0
  },
- "updated": "2027-01-01"
+ "updated": "2027-01-02"
 }
